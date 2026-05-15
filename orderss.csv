@@ -1,0 +1,1001 @@
+Order_ID,Customer_ID,Product_Name,Category,Payment_Method,Shipping_Method,Region,Status,Quantity,Unit_Price,Discount,Order_Date,Shipping_Date
+ORD00001,CUST8270,Basketball,Sports,Credit Card,Same-day,North America,Cancelled,2,274.69,0.06,2025-01-01,2025-01-02
+ORD00002,CUST1860,Book,Clothing,PayPal,Standard,Europe,Delivered,7,138.52,0.16,2025-01-02,2025-01-03
+ORD00003,CUST6390,Shirt,Electronics,Credit Card,Same-day,Europe,Cancelled,8,352.69,0.27,2025-01-03,2025-01-04
+ORD00004,CUST6191,Shirt,Sports,PayPal,Express,Asia,Cancelled,1,331.16,0.24,2025-01-04,2025-01-05
+ORD00005,CUST6734,Book,Clothing,Credit Card,Same-day,South America,Delivered,9,494.62,0.02,2025-01-05,2025-01-06
+ORD00006,CUST7265,Shirt,Books,Cash on Delivery,Standard,Asia,Cancelled,4,136.2,0.21,2025-01-06,2025-01-07
+ORD00007,CUST1466,Sofa,Electronics,Cash on Delivery,Same-day,North America,Pending,4,337.67,0.17,2025-01-07,2025-01-08
+ORD00008,CUST5426,Laptop,Electronics,Cash on Delivery,Standard,Africa,Cancelled,3,30.75,0.27,2025-01-08,2025-01-09
+ORD00009,CUST6578,Sofa,Electronics,Cash on Delivery,Standard,Africa,Delivered,6,61.25,0.04,2025-01-09,2025-01-10
+ORD00010,CUST9322,Shirt,Books,PayPal,Express,Europe,Delivered,1,6.94,0.16,2025-01-10,2025-01-11
+ORD00011,CUST2685,Basketball,Books,PayPal,Express,Africa,Pending,6,499.73,0.26,2025-01-11,2025-01-12
+ORD00012,CUST1769,Laptop,Home,Credit Card,Standard,Africa,Delivered,2,402.13,0.12,2025-01-12,2025-01-13
+ORD00013,CUST7949,Laptop,Clothing,Cash on Delivery,Same-day,Africa,Delivered,9,394.43,0.14,2025-01-13,2025-01-14
+ORD00014,CUST3433,Book,Home,PayPal,Standard,North America,Pending,2,257.31,0.02,2025-01-14,2025-01-15
+ORD00015,CUST6311,Book,Clothing,Credit Card,Standard,Africa,Cancelled,7,153.53,0.08,2025-01-15,2025-01-16
+ORD00016,CUST6051,Basketball,Books,Credit Card,Same-day,Africa,Pending,1,79.88,0.1,2025-01-16,2025-01-17
+ORD00017,CUST7420,Laptop,Books,PayPal,Same-day,Africa,Cancelled,7,145.91,0.28,2025-01-17,2025-01-18
+ORD00018,CUST2184,Basketball,Home,Cash on Delivery,Same-day,Asia,Pending,5,191.11,0.08,2025-01-18,2025-01-19
+ORD00019,CUST5555,Book,Sports,Credit Card,Same-day,North America,Cancelled,8,379.37,0.14,2025-01-19,2025-01-20
+ORD00020,CUST4385,Book,Home,Cash on Delivery,Standard,Europe,Pending,4,272.13,0.2,2025-01-20,2025-01-21
+ORD00021,CUST7396,Laptop,Clothing,Cash on Delivery,Standard,Asia,Cancelled,7,43.35,0.05,2025-01-21,2025-01-22
+ORD00022,CUST9666,Sofa,Home,Cash on Delivery,Express,South America,Pending,6,13.92,0.15,2025-01-22,2025-01-23
+ORD00023,CUST3558,Shirt,Electronics,Credit Card,Standard,North America,Cancelled,5,55.65,0.22,2025-01-23,2025-01-24
+ORD00024,CUST8849,Book,Clothing,Cash on Delivery,Same-day,North America,Pending,4,208.2,0.26,2025-01-24,2025-01-25
+ORD00025,CUST3047,Book,Clothing,Credit Card,Express,South America,Delivered,7,466.93,0.19,2025-01-25,2025-01-26
+ORD00026,CUST3747,Sofa,Sports,Cash on Delivery,Same-day,South America,Cancelled,5,320.51,0.2,2025-01-26,2025-01-27
+ORD00027,CUST1189,Sofa,Books,Credit Card,Standard,South America,Pending,5,401.9,0.04,2025-01-27,2025-01-28
+ORD00028,CUST3734,Basketball,Clothing,Cash on Delivery,Express,Europe,Cancelled,1,235.86,0.28,2025-01-28,2025-01-29
+ORD00029,CUST4005,Basketball,Books,PayPal,Same-day,Africa,Cancelled,2,184.02,0.04,2025-01-29,2025-01-30
+ORD00030,CUST5658,Shirt,Home,Cash on Delivery,Express,North America,Pending,5,58.66,0.23,2025-01-30,2025-01-31
+ORD00031,CUST2899,Shirt,Electronics,Cash on Delivery,Express,Africa,Cancelled,3,438.59,0.08,2025-01-31,2025-02-01
+ORD00032,CUST8734,Laptop,Sports,Credit Card,Standard,Africa,Pending,2,392.66,0.28,2025-02-01,2025-02-02
+ORD00033,CUST2267,Basketball,Books,Credit Card,Same-day,South America,Delivered,4,88.22,0.22,2025-02-02,2025-02-03
+ORD00034,CUST2528,Book,Clothing,Cash on Delivery,Express,Europe,Cancelled,4,258.57,0.23,2025-02-03,2025-02-04
+ORD00035,CUST4556,Basketball,Books,PayPal,Express,Asia,Delivered,4,246.25,0.07,2025-02-04,2025-02-05
+ORD00036,CUST4890,Book,Clothing,PayPal,Same-day,Europe,Cancelled,4,314.42,0.13,2025-02-05,2025-02-06
+ORD00037,CUST9838,Sofa,Books,Credit Card,Express,Africa,Cancelled,3,473.36,0.19,2025-02-06,2025-02-07
+ORD00038,CUST6393,Basketball,Clothing,PayPal,Express,Europe,Cancelled,7,291.99,0.23,2025-02-07,2025-02-08
+ORD00039,CUST9792,Sofa,Home,Cash on Delivery,Express,South America,Pending,9,272.41,0.03,2025-02-08,2025-02-09
+ORD00040,CUST9433,Shirt,Clothing,Credit Card,Same-day,Asia,Delivered,5,29.91,0.29,2025-02-09,2025-02-10
+ORD00041,CUST8513,Shirt,Clothing,Cash on Delivery,Same-day,South America,Cancelled,4,36.14,0.27,2025-02-10,2025-02-11
+ORD00042,CUST3612,Laptop,Electronics,Credit Card,Same-day,Asia,Pending,2,97.74,0.08,2025-02-11,2025-02-12
+ORD00043,CUST8041,Basketball,Clothing,Credit Card,Same-day,Africa,Cancelled,2,21.07,0.25,2025-02-12,2025-02-13
+ORD00044,CUST7235,Sofa,Electronics,Credit Card,Standard,Asia,Pending,5,372.96,0.16,2025-02-13,2025-02-14
+ORD00045,CUST6486,Book,Sports,Credit Card,Express,Asia,Cancelled,7,363.05,0.14,2025-02-14,2025-02-15
+ORD00046,CUST8099,Shirt,Electronics,PayPal,Same-day,Asia,Delivered,9,72.35,0.09,2025-02-15,2025-02-16
+ORD00047,CUST1775,Shirt,Home,Cash on Delivery,Express,Europe,Delivered,7,418.86,0.17,2025-02-16,2025-02-17
+ORD00048,CUST9226,Book,Electronics,Cash on Delivery,Express,Europe,Cancelled,5,81.62,0.22,2025-02-17,2025-02-18
+ORD00049,CUST4152,Sofa,Sports,Cash on Delivery,Standard,Africa,Pending,6,154.08,0.12,2025-02-18,2025-02-19
+ORD00050,CUST2585,Sofa,Home,Credit Card,Same-day,Asia,Cancelled,3,128.24,0.19,2025-02-19,2025-02-20
+ORD00051,CUST4943,Basketball,Books,PayPal,Same-day,North America,Pending,5,189.29,0.21,2025-02-20,2025-02-21
+ORD00052,CUST8555,Basketball,Books,Cash on Delivery,Express,Africa,Cancelled,8,131.06,0.21,2025-02-21,2025-02-22
+ORD00053,CUST4073,Laptop,Electronics,PayPal,Same-day,Asia,Pending,1,247.03,0.02,2025-02-22,2025-02-23
+ORD00054,CUST2021,Shirt,Electronics,Credit Card,Express,Asia,Delivered,1,206.67,0.26,2025-02-23,2025-02-24
+ORD00055,CUST4843,Basketball,Sports,Cash on Delivery,Express,Europe,Cancelled,7,493.35,0.14,2025-02-24,2025-02-25
+ORD00056,CUST8989,Sofa,Sports,PayPal,Standard,Africa,Delivered,5,32.68,0.08,2025-02-25,2025-02-26
+ORD00057,CUST7873,Book,Clothing,Credit Card,Standard,Asia,Delivered,5,75.38,0.07,2025-02-26,2025-02-27
+ORD00058,CUST6675,Sofa,Sports,PayPal,Standard,Asia,Cancelled,1,31.15,0.14,2025-02-27,2025-02-28
+ORD00059,CUST1161,Shirt,Clothing,Cash on Delivery,Express,Africa,Cancelled,9,314.79,0.27,2025-02-28,2025-03-01
+ORD00060,CUST5297,Sofa,Home,Cash on Delivery,Same-day,North America,Pending,1,31.98,0.11,2025-03-01,2025-03-02
+ORD00061,CUST1995,Laptop,Electronics,Credit Card,Standard,Africa,Pending,5,419.04,0.22,2025-03-02,2025-03-03
+ORD00062,CUST8629,Shirt,Home,Credit Card,Same-day,Africa,Delivered,9,258.41,0.03,2025-03-03,2025-03-04
+ORD00063,CUST2016,Book,Sports,Credit Card,Standard,North America,Pending,4,265.87,0.14,2025-03-04,2025-03-05
+ORD00064,CUST8869,Laptop,Home,PayPal,Standard,Africa,Pending,8,282.99,0.3,2025-03-05,2025-03-06
+ORD00065,CUST7439,Shirt,Home,PayPal,Express,Asia,Cancelled,6,89.55,0.23,2025-03-06,2025-03-07
+ORD00066,CUST8892,Book,Home,PayPal,Standard,Africa,Pending,3,102.86,0.06,2025-03-07,2025-03-08
+ORD00067,CUST7863,Laptop,Sports,Credit Card,Standard,North America,Delivered,4,162.81,0.15,2025-03-08,2025-03-09
+ORD00068,CUST8916,Laptop,Home,Cash on Delivery,Express,South America,Pending,2,298.78,0.07,2025-03-09,2025-03-10
+ORD00069,CUST9529,Shirt,Clothing,Cash on Delivery,Same-day,Africa,Delivered,1,109.01,0.12,2025-03-10,2025-03-11
+ORD00070,CUST1878,Basketball,Sports,PayPal,Standard,Europe,Cancelled,8,62.58,0.23,2025-03-11,2025-03-12
+ORD00071,CUST5887,Laptop,Home,PayPal,Express,Asia,Delivered,1,485.21,0.23,2025-03-12,2025-03-13
+ORD00072,CUST5859,Laptop,Sports,Cash on Delivery,Standard,Asia,Pending,1,15.88,0.07,2025-03-13,2025-03-14
+ORD00073,CUST7331,Book,Books,Cash on Delivery,Express,Europe,Cancelled,4,402.34,0.28,2025-03-14,2025-03-15
+ORD00074,CUST9571,Sofa,Clothing,PayPal,Same-day,Europe,Pending,6,395.08,0.18,2025-03-15,2025-03-16
+ORD00075,CUST9684,Shirt,Home,PayPal,Same-day,Africa,Cancelled,9,152.12,0.11,2025-03-16,2025-03-17
+ORD00076,CUST8208,Shirt,Books,Cash on Delivery,Express,Europe,Cancelled,1,72.14,0.15,2025-03-17,2025-03-18
+ORD00077,CUST6276,Basketball,Books,Credit Card,Express,South America,Pending,7,77.09,0.18,2025-03-18,2025-03-19
+ORD00078,CUST3062,Basketball,Sports,PayPal,Express,North America,Pending,5,350.23,0.17,2025-03-19,2025-03-20
+ORD00079,CUST1064,Shirt,Books,Cash on Delivery,Same-day,Europe,Cancelled,8,323.19,0.15,2025-03-20,2025-03-21
+ORD00080,CUST9006,Basketball,Clothing,Cash on Delivery,Standard,Europe,Cancelled,7,392.46,0.15,2025-03-21,2025-03-22
+ORD00081,CUST3568,Book,Clothing,Cash on Delivery,Same-day,South America,Pending,4,469.05,0.05,2025-03-22,2025-03-23
+ORD00082,CUST6463,Shirt,Electronics,Cash on Delivery,Express,Asia,Delivered,4,347.5,0.24,2025-03-23,2025-03-24
+ORD00083,CUST3027,Basketball,Clothing,Credit Card,Express,Asia,Pending,6,82.15,0.16,2025-03-24,2025-03-25
+ORD00084,CUST3695,Shirt,Books,Cash on Delivery,Same-day,Africa,Cancelled,6,125.5,0.04,2025-03-25,2025-03-26
+ORD00085,CUST6258,Sofa,Clothing,PayPal,Express,South America,Pending,9,421.89,0.23,2025-03-26,2025-03-27
+ORD00086,CUST6618,Laptop,Sports,Credit Card,Same-day,North America,Delivered,5,108.61,0.28,2025-03-27,2025-03-28
+ORD00087,CUST7736,Shirt,Electronics,Cash on Delivery,Express,North America,Pending,8,40.9,0.28,2025-03-28,2025-03-29
+ORD00088,CUST1391,Laptop,Books,Credit Card,Standard,South America,Cancelled,5,353.12,0.11,2025-03-29,2025-03-30
+ORD00089,CUST6892,Basketball,Electronics,PayPal,Standard,North America,Pending,2,204.25,0.04,2025-03-30,2025-03-31
+ORD00090,CUST4561,Laptop,Books,Cash on Delivery,Express,Asia,Cancelled,6,460.42,0.16,2025-03-31,2025-04-01
+ORD00091,CUST7184,Shirt,Sports,PayPal,Same-day,North America,Cancelled,9,326.88,0.03,2025-04-01,2025-04-02
+ORD00092,CUST4099,Sofa,Electronics,Cash on Delivery,Standard,North America,Pending,3,49.76,0.28,2025-04-02,2025-04-03
+ORD00093,CUST7278,Basketball,Home,Cash on Delivery,Same-day,South America,Cancelled,1,474.19,0.06,2025-04-03,2025-04-04
+ORD00094,CUST9392,Shirt,Books,Cash on Delivery,Express,South America,Cancelled,1,132.99,0.08,2025-04-04,2025-04-05
+ORD00095,CUST4104,Basketball,Home,Cash on Delivery,Same-day,North America,Delivered,3,171.92,0.12,2025-04-05,2025-04-06
+ORD00096,CUST8215,Book,Electronics,Cash on Delivery,Standard,Europe,Delivered,5,204.12,0.11,2025-04-06,2025-04-07
+ORD00097,CUST3454,Laptop,Home,Credit Card,Same-day,South America,Delivered,3,30.36,0.24,2025-04-07,2025-04-08
+ORD00098,CUST9996,Book,Home,Cash on Delivery,Same-day,Africa,Delivered,9,250.78,0.14,2025-04-08,2025-04-09
+ORD00099,CUST3731,Shirt,Electronics,Cash on Delivery,Express,Africa,Cancelled,8,66.04,0.05,2025-04-09,2025-04-10
+ORD00100,CUST9154,Sofa,Sports,Credit Card,Express,Asia,Pending,3,203.48,0.08,2025-04-10,2025-04-11
+ORD00101,CUST6056,Basketball,Home,Credit Card,Express,North America,Cancelled,9,178.6,0.15,2025-04-11,2025-04-12
+ORD00102,CUST9110,Laptop,Home,Credit Card,Standard,Europe,Cancelled,6,387.56,0.04,2025-04-12,2025-04-13
+ORD00103,CUST4840,Basketball,Sports,Credit Card,Standard,Asia,Cancelled,7,402.57,0.18,2025-04-13,2025-04-14
+ORD00104,CUST2028,Shirt,Home,Credit Card,Express,North America,Pending,4,80.94,0.17,2025-04-14,2025-04-15
+ORD00105,CUST8385,Basketball,Home,Credit Card,Express,South America,Delivered,4,186.44,0.21,2025-04-15,2025-04-16
+ORD00106,CUST1502,Laptop,Home,Cash on Delivery,Standard,Africa,Cancelled,2,189.81,0.28,2025-04-16,2025-04-17
+ORD00107,CUST7910,Shirt,Clothing,Cash on Delivery,Standard,Europe,Cancelled,5,79.95,0.27,2025-04-17,2025-04-18
+ORD00108,CUST7938,Basketball,Sports,PayPal,Standard,Africa,Delivered,8,400.23,0.28,2025-04-18,2025-04-19
+ORD00109,CUST5488,Sofa,Home,Cash on Delivery,Standard,South America,Cancelled,7,355.08,0.07,2025-04-19,2025-04-20
+ORD00110,CUST1206,Shirt,Sports,Cash on Delivery,Express,North America,Pending,7,99.24,0.04,2025-04-20,2025-04-21
+ORD00111,CUST6134,Shirt,Books,Credit Card,Standard,South America,Cancelled,6,186.53,0.09,2025-04-21,2025-04-22
+ORD00112,CUST6977,Sofa,Books,Credit Card,Express,South America,Cancelled,3,57.37,0.27,2025-04-22,2025-04-23
+ORD00113,CUST8721,Book,Home,Cash on Delivery,Same-day,Africa,Delivered,5,315.96,0.29,2025-04-23,2025-04-24
+ORD00114,CUST8035,Laptop,Sports,PayPal,Same-day,Europe,Cancelled,1,65.08,0.26,2025-04-24,2025-04-25
+ORD00115,CUST2484,Book,Sports,Credit Card,Standard,South America,Cancelled,7,493.04,0.03,2025-04-25,2025-04-26
+ORD00116,CUST8858,Basketball,Sports,Cash on Delivery,Same-day,Africa,Pending,9,391.44,0.28,2025-04-26,2025-04-27
+ORD00117,CUST1863,Sofa,Clothing,Cash on Delivery,Same-day,Europe,Delivered,1,198.17,0.13,2025-04-27,2025-04-28
+ORD00118,CUST3790,Book,Books,PayPal,Same-day,North America,Delivered,2,291.39,0.0,2025-04-28,2025-04-29
+ORD00119,CUST8408,Shirt,Sports,PayPal,Standard,North America,Pending,3,456.11,0.13,2025-04-29,2025-04-30
+ORD00120,CUST9755,Basketball,Sports,Credit Card,Standard,Asia,Cancelled,3,279.28,0.01,2025-04-30,2025-05-01
+ORD00121,CUST6116,Basketball,Clothing,PayPal,Same-day,Africa,Delivered,8,91.38,0.16,2025-05-01,2025-05-02
+ORD00122,CUST7019,Book,Clothing,Cash on Delivery,Express,Europe,Delivered,7,192.46,0.1,2025-05-02,2025-05-03
+ORD00123,CUST2757,Book,Sports,Cash on Delivery,Same-day,South America,Cancelled,6,422.36,0.14,2025-05-03,2025-05-04
+ORD00124,CUST8574,Sofa,Electronics,PayPal,Standard,North America,Cancelled,4,323.89,0.18,2025-05-04,2025-05-05
+ORD00125,CUST7374,Laptop,Sports,PayPal,Standard,Europe,Delivered,9,327.11,0.26,2025-05-05,2025-05-06
+ORD00126,CUST7892,Book,Sports,PayPal,Standard,Africa,Cancelled,1,434.08,0.2,2025-05-06,2025-05-07
+ORD00127,CUST2678,Book,Clothing,PayPal,Same-day,Asia,Delivered,2,447.52,0.13,2025-05-07,2025-05-08
+ORD00128,CUST4242,Shirt,Clothing,Credit Card,Express,North America,Cancelled,4,460.3,0.25,2025-05-08,2025-05-09
+ORD00129,CUST5636,Basketball,Sports,PayPal,Standard,Europe,Cancelled,3,51.95,0.27,2025-05-09,2025-05-10
+ORD00130,CUST2059,Laptop,Sports,Credit Card,Standard,Europe,Pending,1,274.34,0.04,2025-05-10,2025-05-11
+ORD00131,CUST7668,Shirt,Sports,Cash on Delivery,Same-day,Europe,Cancelled,5,371.55,0.16,2025-05-11,2025-05-12
+ORD00132,CUST4157,Sofa,Clothing,PayPal,Express,Africa,Pending,7,379.68,0.09,2025-05-12,2025-05-13
+ORD00133,CUST6915,Sofa,Sports,Credit Card,Same-day,Africa,Cancelled,2,305.32,0.01,2025-05-13,2025-05-14
+ORD00134,CUST3693,Book,Sports,PayPal,Standard,Africa,Delivered,5,87.56,0.2,2025-05-14,2025-05-15
+ORD00135,CUST4627,Book,Home,Cash on Delivery,Express,South America,Delivered,6,399.72,0.26,2025-05-15,2025-05-16
+ORD00136,CUST6450,Sofa,Electronics,Cash on Delivery,Express,Europe,Cancelled,7,361.46,0.05,2025-05-16,2025-05-17
+ORD00137,CUST2663,Book,Books,Cash on Delivery,Standard,North America,Cancelled,1,47.64,0.24,2025-05-17,2025-05-18
+ORD00138,CUST6592,Laptop,Electronics,PayPal,Express,Africa,Delivered,7,234.59,0.26,2025-05-18,2025-05-19
+ORD00139,CUST8392,Book,Home,PayPal,Express,Africa,Cancelled,4,91.12,0.27,2025-05-19,2025-05-20
+ORD00140,CUST2306,Basketball,Books,Credit Card,Same-day,Europe,Pending,8,172.05,0.08,2025-05-20,2025-05-21
+ORD00141,CUST7776,Book,Sports,Cash on Delivery,Standard,Africa,Pending,4,13.95,0.27,2025-05-21,2025-05-22
+ORD00142,CUST6864,Shirt,Home,PayPal,Standard,South America,Pending,6,203.16,0.1,2025-05-22,2025-05-23
+ORD00143,CUST8526,Laptop,Sports,Cash on Delivery,Standard,South America,Pending,9,277.19,0.17,2025-05-23,2025-05-24
+ORD00144,CUST9901,Shirt,Clothing,Cash on Delivery,Standard,Africa,Pending,5,311.69,0.02,2025-05-24,2025-05-25
+ORD00145,CUST6575,Shirt,Home,Credit Card,Standard,Europe,Cancelled,4,333.43,0.01,2025-05-25,2025-05-26
+ORD00146,CUST6530,Basketball,Clothing,Credit Card,Express,Europe,Cancelled,8,418.96,0.22,2025-05-26,2025-05-27
+ORD00147,CUST5413,Laptop,Home,Credit Card,Same-day,Europe,Pending,9,111.65,0.13,2025-05-27,2025-05-28
+ORD00148,CUST4748,Laptop,Home,Credit Card,Standard,Asia,Cancelled,4,64.64,0.08,2025-05-28,2025-05-29
+ORD00149,CUST1663,Laptop,Clothing,Cash on Delivery,Same-day,Africa,Cancelled,3,426.51,0.06,2025-05-29,2025-05-30
+ORD00150,CUST2998,Laptop,Books,Credit Card,Same-day,Europe,Pending,8,82.52,0.2,2025-05-30,2025-05-31
+ORD00151,CUST8994,Laptop,Electronics,Credit Card,Express,South America,Cancelled,5,487.51,0.0,2025-05-31,2025-06-01
+ORD00152,CUST2495,Basketball,Sports,Credit Card,Standard,North America,Cancelled,2,422.06,0.24,2025-06-01,2025-06-02
+ORD00153,CUST4304,Book,Home,Credit Card,Express,North America,Cancelled,9,252.93,0.02,2025-06-02,2025-06-03
+ORD00154,CUST4763,Shirt,Sports,Cash on Delivery,Standard,Europe,Pending,3,490.8,0.06,2025-06-03,2025-06-04
+ORD00155,CUST6232,Laptop,Clothing,Credit Card,Express,North America,Cancelled,2,53.2,0.12,2025-06-04,2025-06-05
+ORD00156,CUST2853,Book,Sports,Cash on Delivery,Same-day,North America,Delivered,1,155.02,0.15,2025-06-05,2025-06-06
+ORD00157,CUST7585,Book,Clothing,PayPal,Standard,Asia,Delivered,8,320.92,0.11,2025-06-06,2025-06-07
+ORD00158,CUST2291,Shirt,Sports,Cash on Delivery,Same-day,South America,Pending,3,178.25,0.1,2025-06-07,2025-06-08
+ORD00159,CUST4581,Basketball,Electronics,Cash on Delivery,Same-day,South America,Delivered,7,464.54,0.29,2025-06-08,2025-06-09
+ORD00160,CUST8554,Sofa,Electronics,Credit Card,Express,Asia,Pending,1,37.48,0.19,2025-06-09,2025-06-10
+ORD00161,CUST8280,Sofa,Electronics,PayPal,Standard,Asia,Delivered,1,276.96,0.01,2025-06-10,2025-06-11
+ORD00162,CUST2636,Book,Electronics,PayPal,Same-day,North America,Delivered,9,297.48,0.13,2025-06-11,2025-06-12
+ORD00163,CUST4696,Shirt,Electronics,PayPal,Express,Africa,Delivered,8,328.1,0.26,2025-06-12,2025-06-13
+ORD00164,CUST1698,Sofa,Electronics,PayPal,Standard,North America,Pending,3,131.55,0.09,2025-06-13,2025-06-14
+ORD00165,CUST5737,Book,Clothing,Cash on Delivery,Standard,Asia,Pending,6,185.46,0.03,2025-06-14,2025-06-15
+ORD00166,CUST1854,Basketball,Home,PayPal,Same-day,South America,Cancelled,3,422.62,0.23,2025-06-15,2025-06-16
+ORD00167,CUST9164,Sofa,Sports,Cash on Delivery,Standard,North America,Pending,4,101.5,0.18,2025-06-16,2025-06-17
+ORD00168,CUST6855,Book,Electronics,Cash on Delivery,Same-day,Africa,Delivered,1,414.3,0.17,2025-06-17,2025-06-18
+ORD00169,CUST8392,Book,Clothing,Cash on Delivery,Standard,North America,Delivered,5,283.51,0.02,2025-06-18,2025-06-19
+ORD00170,CUST7528,Laptop,Clothing,PayPal,Express,Europe,Pending,1,382.28,0.04,2025-06-19,2025-06-20
+ORD00171,CUST6249,Basketball,Clothing,Credit Card,Same-day,North America,Pending,1,358.24,0.19,2025-06-20,2025-06-21
+ORD00172,CUST6172,Laptop,Home,Credit Card,Same-day,Asia,Pending,7,107.72,0.06,2025-06-21,2025-06-22
+ORD00173,CUST2707,Shirt,Sports,PayPal,Standard,South America,Cancelled,6,286.56,0.15,2025-06-22,2025-06-23
+ORD00174,CUST6791,Laptop,Home,Credit Card,Standard,South America,Delivered,2,434.52,0.16,2025-06-23,2025-06-24
+ORD00175,CUST6535,Laptop,Books,Credit Card,Same-day,Asia,Cancelled,2,218.9,0.09,2025-06-24,2025-06-25
+ORD00176,CUST5931,Sofa,Clothing,Cash on Delivery,Standard,Europe,Cancelled,7,483.46,0.28,2025-06-25,2025-06-26
+ORD00177,CUST4510,Book,Books,Cash on Delivery,Express,Asia,Delivered,1,228.85,0.25,2025-06-26,2025-06-27
+ORD00178,CUST1202,Basketball,Electronics,PayPal,Standard,North America,Delivered,2,75.68,0.22,2025-06-27,2025-06-28
+ORD00179,CUST5218,Laptop,Electronics,PayPal,Express,Asia,Pending,8,197.77,0.02,2025-06-28,2025-06-29
+ORD00180,CUST9958,Basketball,Home,Credit Card,Express,Asia,Pending,6,476.09,0.03,2025-06-29,2025-06-30
+ORD00181,CUST5389,Laptop,Sports,Cash on Delivery,Express,Europe,Cancelled,2,163.26,0.15,2025-06-30,2025-07-01
+ORD00182,CUST3327,Shirt,Books,PayPal,Express,North America,Pending,7,434.71,0.05,2025-07-01,2025-07-02
+ORD00183,CUST9004,Laptop,Sports,PayPal,Express,Africa,Pending,4,441.22,0.29,2025-07-02,2025-07-03
+ORD00184,CUST3931,Sofa,Home,PayPal,Standard,Africa,Delivered,2,178.34,0.05,2025-07-03,2025-07-04
+ORD00185,CUST8777,Book,Electronics,PayPal,Express,South America,Delivered,6,46.21,0.15,2025-07-04,2025-07-05
+ORD00186,CUST1197,Shirt,Sports,PayPal,Standard,Asia,Pending,9,363.66,0.11,2025-07-05,2025-07-06
+ORD00187,CUST8125,Laptop,Sports,PayPal,Express,South America,Delivered,9,159.2,0.19,2025-07-06,2025-07-07
+ORD00188,CUST2930,Basketball,Electronics,Credit Card,Same-day,Europe,Pending,8,392.55,0.04,2025-07-07,2025-07-08
+ORD00189,CUST7287,Shirt,Books,Cash on Delivery,Express,Africa,Delivered,3,224.11,0.13,2025-07-08,2025-07-09
+ORD00190,CUST9800,Shirt,Electronics,Cash on Delivery,Same-day,Asia,Delivered,3,245.21,0.08,2025-07-09,2025-07-10
+ORD00191,CUST5282,Laptop,Sports,PayPal,Express,Europe,Delivered,2,390.07,0.27,2025-07-10,2025-07-11
+ORD00192,CUST3511,Shirt,Books,Cash on Delivery,Express,Europe,Delivered,5,194.27,0.01,2025-07-11,2025-07-12
+ORD00193,CUST1659,Basketball,Books,Cash on Delivery,Express,Asia,Pending,4,224.35,0.27,2025-07-12,2025-07-13
+ORD00194,CUST3811,Shirt,Electronics,Cash on Delivery,Same-day,Europe,Cancelled,7,191.21,0.25,2025-07-13,2025-07-14
+ORD00195,CUST8098,Basketball,Sports,PayPal,Same-day,Asia,Delivered,4,186.83,0.09,2025-07-14,2025-07-15
+ORD00196,CUST7546,Laptop,Home,PayPal,Express,Asia,Pending,9,265.34,0.24,2025-07-15,2025-07-16
+ORD00197,CUST2986,Book,Sports,Cash on Delivery,Standard,North America,Pending,2,405.36,0.01,2025-07-16,2025-07-17
+ORD00198,CUST9338,Shirt,Clothing,Cash on Delivery,Express,South America,Delivered,6,184.08,0.29,2025-07-17,2025-07-18
+ORD00199,CUST3911,Book,Home,PayPal,Same-day,Europe,Cancelled,7,264.51,0.16,2025-07-18,2025-07-19
+ORD00200,CUST2734,Basketball,Books,Credit Card,Express,Europe,Delivered,4,337.01,0.09,2025-07-19,2025-07-20
+ORD00201,CUST2843,Shirt,Home,Cash on Delivery,Same-day,North America,Pending,6,138.37,0.11,2025-07-20,2025-07-21
+ORD00202,CUST9680,Sofa,Books,Credit Card,Same-day,North America,Cancelled,7,142.37,0.02,2025-07-21,2025-07-22
+ORD00203,CUST3976,Book,Books,Cash on Delivery,Same-day,North America,Pending,4,467.04,0.3,2025-07-22,2025-07-23
+ORD00204,CUST2959,Shirt,Home,Credit Card,Express,Africa,Delivered,8,363.15,0.01,2025-07-23,2025-07-24
+ORD00205,CUST6759,Book,Books,Credit Card,Same-day,Africa,Cancelled,9,290.71,0.2,2025-07-24,2025-07-25
+ORD00206,CUST7694,Shirt,Books,Credit Card,Same-day,Africa,Pending,1,325.62,0.13,2025-07-25,2025-07-26
+ORD00207,CUST3385,Laptop,Clothing,PayPal,Express,Asia,Pending,7,19.5,0.28,2025-07-26,2025-07-27
+ORD00208,CUST5736,Book,Sports,Credit Card,Same-day,Europe,Pending,9,310.96,0.07,2025-07-27,2025-07-28
+ORD00209,CUST2802,Sofa,Sports,Credit Card,Express,South America,Delivered,5,257.21,0.16,2025-07-28,2025-07-29
+ORD00210,CUST9155,Sofa,Clothing,Credit Card,Same-day,Asia,Cancelled,2,275.15,0.14,2025-07-29,2025-07-30
+ORD00211,CUST9120,Basketball,Home,Cash on Delivery,Standard,Europe,Delivered,6,182.91,0.21,2025-07-30,2025-07-31
+ORD00212,CUST7616,Shirt,Electronics,Credit Card,Standard,Europe,Delivered,7,45.33,0.02,2025-07-31,2025-08-01
+ORD00213,CUST6534,Book,Electronics,Cash on Delivery,Same-day,North America,Delivered,2,100.7,0.06,2025-08-01,2025-08-02
+ORD00214,CUST5061,Basketball,Electronics,Credit Card,Standard,North America,Cancelled,2,475.62,0.06,2025-08-02,2025-08-03
+ORD00215,CUST1262,Book,Clothing,Credit Card,Express,Asia,Delivered,1,207.31,0.22,2025-08-03,2025-08-04
+ORD00216,CUST7287,Shirt,Clothing,PayPal,Standard,North America,Delivered,4,236.01,0.06,2025-08-04,2025-08-05
+ORD00217,CUST9815,Sofa,Books,Cash on Delivery,Same-day,Europe,Delivered,7,31.09,0.17,2025-08-05,2025-08-06
+ORD00218,CUST3049,Laptop,Electronics,Credit Card,Same-day,North America,Delivered,9,23.6,0.06,2025-08-06,2025-08-07
+ORD00219,CUST6423,Sofa,Home,Cash on Delivery,Express,Africa,Pending,3,360.0,0.26,2025-08-07,2025-08-08
+ORD00220,CUST5548,Basketball,Home,Cash on Delivery,Same-day,North America,Delivered,7,271.36,0.28,2025-08-08,2025-08-09
+ORD00221,CUST4108,Laptop,Electronics,PayPal,Express,Europe,Pending,7,256.81,0.16,2025-08-09,2025-08-10
+ORD00222,CUST8158,Basketball,Electronics,PayPal,Standard,Asia,Delivered,7,125.35,0.11,2025-08-10,2025-08-11
+ORD00223,CUST8400,Shirt,Electronics,PayPal,Standard,South America,Cancelled,2,373.65,0.07,2025-08-11,2025-08-12
+ORD00224,CUST4170,Laptop,Clothing,PayPal,Express,North America,Pending,6,88.28,0.01,2025-08-12,2025-08-13
+ORD00225,CUST3255,Basketball,Clothing,PayPal,Express,Europe,Pending,2,99.02,0.08,2025-08-13,2025-08-14
+ORD00226,CUST2154,Shirt,Clothing,PayPal,Same-day,South America,Pending,6,233.05,0.2,2025-08-14,2025-08-15
+ORD00227,CUST5499,Sofa,Sports,PayPal,Standard,South America,Pending,3,146.71,0.16,2025-08-15,2025-08-16
+ORD00228,CUST7295,Shirt,Home,PayPal,Express,Africa,Cancelled,2,127.49,0.28,2025-08-16,2025-08-17
+ORD00229,CUST7197,Book,Home,Credit Card,Standard,South America,Delivered,6,324.39,0.12,2025-08-17,2025-08-18
+ORD00230,CUST2648,Shirt,Books,Cash on Delivery,Express,Europe,Pending,2,327.23,0.21,2025-08-18,2025-08-19
+ORD00231,CUST6539,Shirt,Clothing,PayPal,Standard,Europe,Cancelled,5,413.14,0.15,2025-08-19,2025-08-20
+ORD00232,CUST5199,Book,Sports,PayPal,Same-day,North America,Pending,2,211.77,0.15,2025-08-20,2025-08-21
+ORD00233,CUST9445,Basketball,Sports,Cash on Delivery,Standard,North America,Delivered,3,41.18,0.08,2025-08-21,2025-08-22
+ORD00234,CUST3557,Basketball,Home,Credit Card,Standard,North America,Pending,3,140.46,0.14,2025-08-22,2025-08-23
+ORD00235,CUST6592,Shirt,Clothing,Cash on Delivery,Standard,South America,Cancelled,6,490.1,0.14,2025-08-23,2025-08-24
+ORD00236,CUST1098,Book,Books,Cash on Delivery,Standard,South America,Delivered,6,300.15,0.21,2025-08-24,2025-08-25
+ORD00237,CUST3200,Book,Clothing,PayPal,Standard,Africa,Cancelled,3,356.32,0.28,2025-08-25,2025-08-26
+ORD00238,CUST3961,Sofa,Electronics,Cash on Delivery,Same-day,North America,Delivered,3,8.64,0.1,2025-08-26,2025-08-27
+ORD00239,CUST5973,Basketball,Clothing,Cash on Delivery,Express,Asia,Delivered,1,261.51,0.01,2025-08-27,2025-08-28
+ORD00240,CUST5433,Laptop,Electronics,PayPal,Standard,Africa,Delivered,7,23.58,0.15,2025-08-28,2025-08-29
+ORD00241,CUST3869,Basketball,Electronics,PayPal,Same-day,Asia,Pending,8,286.77,0.16,2025-08-29,2025-08-30
+ORD00242,CUST1956,Basketball,Books,PayPal,Standard,South America,Cancelled,2,460.78,0.05,2025-08-30,2025-08-31
+ORD00243,CUST9352,Sofa,Home,PayPal,Standard,Africa,Cancelled,4,484.37,0.23,2025-08-31,2025-09-01
+ORD00244,CUST6699,Laptop,Clothing,Cash on Delivery,Express,Africa,Cancelled,7,272.57,0.3,2025-09-01,2025-09-02
+ORD00245,CUST7944,Sofa,Electronics,Cash on Delivery,Standard,Europe,Delivered,8,231.81,0.28,2025-09-02,2025-09-03
+ORD00246,CUST5493,Laptop,Clothing,Credit Card,Same-day,South America,Pending,1,472.78,0.06,2025-09-03,2025-09-04
+ORD00247,CUST5911,Shirt,Home,Credit Card,Same-day,South America,Delivered,4,338.44,0.26,2025-09-04,2025-09-05
+ORD00248,CUST4987,Laptop,Home,Cash on Delivery,Express,Africa,Cancelled,6,37.13,0.21,2025-09-05,2025-09-06
+ORD00249,CUST7015,Sofa,Sports,Credit Card,Standard,South America,Pending,3,235.53,0.14,2025-09-06,2025-09-07
+ORD00250,CUST2218,Basketball,Home,Cash on Delivery,Same-day,Africa,Pending,5,123.92,0.16,2025-09-07,2025-09-08
+ORD00251,CUST5496,Laptop,Books,Credit Card,Standard,Europe,Pending,9,237.55,0.25,2025-09-08,2025-09-09
+ORD00252,CUST5735,Laptop,Electronics,PayPal,Standard,Africa,Cancelled,3,230.46,0.14,2025-09-09,2025-09-10
+ORD00253,CUST5555,Book,Sports,Credit Card,Standard,South America,Pending,5,293.16,0.11,2025-09-10,2025-09-11
+ORD00254,CUST9050,Basketball,Books,PayPal,Express,South America,Pending,8,181.6,0.15,2025-09-11,2025-09-12
+ORD00255,CUST4446,Shirt,Clothing,PayPal,Standard,Africa,Delivered,6,86.31,0.17,2025-09-12,2025-09-13
+ORD00256,CUST2045,Sofa,Electronics,PayPal,Same-day,Africa,Delivered,4,254.34,0.06,2025-09-13,2025-09-14
+ORD00257,CUST7893,Shirt,Home,PayPal,Standard,Africa,Pending,8,415.95,0.27,2025-09-14,2025-09-15
+ORD00258,CUST2693,Basketball,Electronics,Credit Card,Same-day,North America,Pending,3,333.69,0.2,2025-09-15,2025-09-16
+ORD00259,CUST4436,Laptop,Clothing,Cash on Delivery,Standard,South America,Delivered,3,172.49,0.19,2025-09-16,2025-09-17
+ORD00260,CUST9754,Laptop,Sports,PayPal,Same-day,South America,Delivered,4,468.08,0.03,2025-09-17,2025-09-18
+ORD00261,CUST6895,Basketball,Sports,Credit Card,Same-day,North America,Delivered,9,456.54,0.18,2025-09-18,2025-09-19
+ORD00262,CUST4354,Laptop,Sports,PayPal,Standard,Africa,Cancelled,5,108.63,0.04,2025-09-19,2025-09-20
+ORD00263,CUST1225,Laptop,Home,Credit Card,Standard,Europe,Cancelled,8,24.51,0.02,2025-09-20,2025-09-21
+ORD00264,CUST5893,Laptop,Books,Credit Card,Same-day,Africa,Delivered,6,371.95,0.16,2025-09-21,2025-09-22
+ORD00265,CUST8022,Sofa,Books,Credit Card,Express,Africa,Pending,3,414.67,0.12,2025-09-22,2025-09-23
+ORD00266,CUST6600,Sofa,Electronics,Cash on Delivery,Standard,North America,Delivered,8,484.09,0.18,2025-09-23,2025-09-24
+ORD00267,CUST8996,Book,Home,Credit Card,Express,South America,Cancelled,9,445.47,0.03,2025-09-24,2025-09-25
+ORD00268,CUST8683,Shirt,Sports,Credit Card,Standard,Africa,Pending,8,302.26,0.13,2025-09-25,2025-09-26
+ORD00269,CUST5642,Basketball,Sports,Cash on Delivery,Standard,South America,Cancelled,4,267.38,0.05,2025-09-26,2025-09-27
+ORD00270,CUST8679,Basketball,Clothing,Cash on Delivery,Standard,Asia,Pending,6,18.78,0.3,2025-09-27,2025-09-28
+ORD00271,CUST9208,Basketball,Clothing,Credit Card,Standard,South America,Cancelled,1,127.09,0.17,2025-09-28,2025-09-29
+ORD00272,CUST8339,Book,Sports,Cash on Delivery,Express,Europe,Pending,4,232.51,0.21,2025-09-29,2025-09-30
+ORD00273,CUST3205,Sofa,Sports,PayPal,Standard,Europe,Pending,8,316.11,0.1,2025-09-30,2025-10-01
+ORD00274,CUST2069,Book,Home,PayPal,Same-day,Africa,Pending,1,280.84,0.03,2025-10-01,2025-10-02
+ORD00275,CUST4444,Basketball,Books,Cash on Delivery,Same-day,South America,Pending,3,372.6,0.29,2025-10-02,2025-10-03
+ORD00276,CUST2060,Shirt,Clothing,Cash on Delivery,Express,Africa,Cancelled,1,143.48,0.09,2025-10-03,2025-10-04
+ORD00277,CUST3327,Laptop,Books,Credit Card,Standard,North America,Cancelled,9,284.65,0.13,2025-10-04,2025-10-05
+ORD00278,CUST4420,Sofa,Home,Cash on Delivery,Same-day,Europe,Pending,2,48.63,0.19,2025-10-05,2025-10-06
+ORD00279,CUST1301,Sofa,Sports,Credit Card,Express,Africa,Pending,9,209.76,0.01,2025-10-06,2025-10-07
+ORD00280,CUST1606,Book,Books,PayPal,Standard,North America,Cancelled,4,376.33,0.24,2025-10-07,2025-10-08
+ORD00281,CUST4170,Sofa,Sports,Cash on Delivery,Same-day,Africa,Pending,2,348.23,0.16,2025-10-08,2025-10-09
+ORD00282,CUST1699,Basketball,Sports,Credit Card,Same-day,South America,Pending,4,495.37,0.08,2025-10-09,2025-10-10
+ORD00283,CUST6088,Basketball,Electronics,Credit Card,Express,South America,Pending,6,142.56,0.02,2025-10-10,2025-10-11
+ORD00284,CUST1190,Book,Books,PayPal,Standard,South America,Delivered,7,251.6,0.05,2025-10-11,2025-10-12
+ORD00285,CUST1980,Basketball,Books,Cash on Delivery,Standard,South America,Pending,3,168.12,0.27,2025-10-12,2025-10-13
+ORD00286,CUST3975,Shirt,Sports,PayPal,Same-day,Asia,Delivered,3,223.1,0.21,2025-10-13,2025-10-14
+ORD00287,CUST7102,Book,Home,Credit Card,Same-day,North America,Pending,8,429.19,0.07,2025-10-14,2025-10-15
+ORD00288,CUST2184,Shirt,Electronics,Credit Card,Same-day,North America,Cancelled,5,343.68,0.02,2025-10-15,2025-10-16
+ORD00289,CUST4327,Laptop,Sports,Cash on Delivery,Standard,South America,Delivered,4,441.81,0.21,2025-10-16,2025-10-17
+ORD00290,CUST4394,Shirt,Clothing,Credit Card,Express,Asia,Delivered,7,105.74,0.17,2025-10-17,2025-10-18
+ORD00291,CUST9319,Laptop,Clothing,Cash on Delivery,Express,South America,Pending,7,437.31,0.12,2025-10-18,2025-10-19
+ORD00292,CUST2816,Laptop,Electronics,PayPal,Standard,Asia,Pending,9,34.58,0.11,2025-10-19,2025-10-20
+ORD00293,CUST6854,Shirt,Home,Cash on Delivery,Express,South America,Delivered,9,444.86,0.07,2025-10-20,2025-10-21
+ORD00294,CUST7709,Book,Sports,Cash on Delivery,Same-day,Europe,Cancelled,5,167.89,0.2,2025-10-21,2025-10-22
+ORD00295,CUST1569,Basketball,Books,Credit Card,Express,Europe,Cancelled,8,160.72,0.29,2025-10-22,2025-10-23
+ORD00296,CUST6442,Basketball,Electronics,Credit Card,Express,Africa,Pending,1,258.48,0.05,2025-10-23,2025-10-24
+ORD00297,CUST2895,Laptop,Home,Cash on Delivery,Express,South America,Cancelled,9,470.64,0.18,2025-10-24,2025-10-25
+ORD00298,CUST3733,Laptop,Books,Credit Card,Same-day,North America,Cancelled,8,28.65,0.13,2025-10-25,2025-10-26
+ORD00299,CUST4863,Book,Clothing,Credit Card,Standard,Africa,Pending,6,179.35,0.13,2025-10-26,2025-10-27
+ORD00300,CUST8455,Sofa,Clothing,Credit Card,Same-day,Europe,Cancelled,3,429.0,0.08,2025-10-27,2025-10-28
+ORD00301,CUST5014,Shirt,Books,Cash on Delivery,Standard,South America,Pending,3,201.05,0.25,2025-10-28,2025-10-29
+ORD00302,CUST2686,Laptop,Electronics,Credit Card,Standard,Africa,Delivered,8,103.58,0.15,2025-10-29,2025-10-30
+ORD00303,CUST4009,Basketball,Clothing,Cash on Delivery,Standard,South America,Pending,5,215.27,0.16,2025-10-30,2025-10-31
+ORD00304,CUST8806,Book,Sports,Credit Card,Express,Europe,Delivered,7,195.85,0.09,2025-10-31,2025-11-01
+ORD00305,CUST1154,Shirt,Books,PayPal,Express,Africa,Delivered,5,458.13,0.05,2025-11-01,2025-11-02
+ORD00306,CUST2409,Book,Books,Credit Card,Standard,Europe,Cancelled,8,382.16,0.03,2025-11-02,2025-11-03
+ORD00307,CUST1784,Shirt,Clothing,Credit Card,Standard,Asia,Cancelled,4,255.03,0.21,2025-11-03,2025-11-04
+ORD00308,CUST9096,Shirt,Electronics,Cash on Delivery,Express,Europe,Cancelled,2,494.24,0.06,2025-11-04,2025-11-05
+ORD00309,CUST8560,Laptop,Sports,Cash on Delivery,Same-day,South America,Pending,3,235.31,0.21,2025-11-05,2025-11-06
+ORD00310,CUST8343,Book,Electronics,Credit Card,Standard,North America,Cancelled,8,33.83,0.12,2025-11-06,2025-11-07
+ORD00311,CUST8206,Book,Home,PayPal,Same-day,Europe,Delivered,7,134.83,0.12,2025-11-07,2025-11-08
+ORD00312,CUST6596,Basketball,Home,Credit Card,Express,North America,Cancelled,2,220.85,0.14,2025-11-08,2025-11-09
+ORD00313,CUST6801,Basketball,Clothing,Credit Card,Standard,Asia,Cancelled,6,82.67,0.11,2025-11-09,2025-11-10
+ORD00314,CUST3806,Laptop,Clothing,PayPal,Same-day,Africa,Pending,9,474.04,0.03,2025-11-10,2025-11-11
+ORD00315,CUST1537,Laptop,Clothing,Cash on Delivery,Same-day,Africa,Pending,4,384.59,0.09,2025-11-11,2025-11-12
+ORD00316,CUST6986,Sofa,Home,Credit Card,Same-day,North America,Delivered,9,137.8,0.2,2025-11-12,2025-11-13
+ORD00317,CUST2841,Basketball,Electronics,Cash on Delivery,Express,Africa,Pending,2,297.45,0.2,2025-11-13,2025-11-14
+ORD00318,CUST9716,Shirt,Electronics,Cash on Delivery,Express,Europe,Cancelled,2,362.12,0.09,2025-11-14,2025-11-15
+ORD00319,CUST7971,Book,Clothing,PayPal,Same-day,North America,Pending,9,470.93,0.14,2025-11-15,2025-11-16
+ORD00320,CUST6625,Laptop,Sports,PayPal,Same-day,South America,Delivered,7,441.41,0.06,2025-11-16,2025-11-17
+ORD00321,CUST3950,Book,Electronics,Cash on Delivery,Express,Europe,Cancelled,7,260.02,0.06,2025-11-17,2025-11-18
+ORD00322,CUST8992,Book,Home,Credit Card,Same-day,Europe,Delivered,1,388.45,0.01,2025-11-18,2025-11-19
+ORD00323,CUST5780,Sofa,Books,Cash on Delivery,Same-day,Europe,Pending,6,283.26,0.27,2025-11-19,2025-11-20
+ORD00324,CUST3368,Basketball,Books,Credit Card,Express,South America,Pending,7,278.59,0.06,2025-11-20,2025-11-21
+ORD00325,CUST7655,Laptop,Books,Credit Card,Same-day,Asia,Delivered,6,61.8,0.07,2025-11-21,2025-11-22
+ORD00326,CUST9173,Book,Sports,PayPal,Same-day,Africa,Cancelled,6,67.44,0.08,2025-11-22,2025-11-23
+ORD00327,CUST5495,Laptop,Clothing,Credit Card,Same-day,North America,Pending,2,267.12,0.04,2025-11-23,2025-11-24
+ORD00328,CUST7002,Shirt,Home,Credit Card,Express,Asia,Pending,6,138.09,0.19,2025-11-24,2025-11-25
+ORD00329,CUST7614,Sofa,Sports,Cash on Delivery,Same-day,North America,Cancelled,4,15.41,0.02,2025-11-25,2025-11-26
+ORD00330,CUST6919,Shirt,Home,PayPal,Express,Africa,Pending,9,362.81,0.04,2025-11-26,2025-11-27
+ORD00331,CUST1853,Laptop,Home,Credit Card,Express,South America,Delivered,1,21.08,0.19,2025-11-27,2025-11-28
+ORD00332,CUST5146,Laptop,Clothing,Credit Card,Standard,Europe,Pending,8,299.66,0.1,2025-11-28,2025-11-29
+ORD00333,CUST4769,Basketball,Books,PayPal,Standard,Europe,Pending,5,271.9,0.21,2025-11-29,2025-11-30
+ORD00334,CUST1574,Book,Clothing,Cash on Delivery,Same-day,South America,Cancelled,1,484.56,0.17,2025-11-30,2025-12-01
+ORD00335,CUST2148,Book,Sports,PayPal,Express,Asia,Delivered,4,244.69,0.08,2025-12-01,2025-12-02
+ORD00336,CUST7293,Shirt,Sports,PayPal,Standard,Asia,Cancelled,1,36.48,0.2,2025-12-02,2025-12-03
+ORD00337,CUST7457,Sofa,Sports,Credit Card,Same-day,North America,Pending,6,278.09,0.03,2025-12-03,2025-12-04
+ORD00338,CUST8509,Book,Clothing,Credit Card,Standard,South America,Pending,2,421.34,0.16,2025-12-04,2025-12-05
+ORD00339,CUST5777,Basketball,Home,Cash on Delivery,Standard,Asia,Cancelled,5,498.44,0.13,2025-12-05,2025-12-06
+ORD00340,CUST4854,Shirt,Home,Credit Card,Express,South America,Cancelled,7,218.02,0.08,2025-12-06,2025-12-07
+ORD00341,CUST3491,Shirt,Electronics,Credit Card,Express,Africa,Cancelled,2,163.55,0.18,2025-12-07,2025-12-08
+ORD00342,CUST4124,Basketball,Sports,PayPal,Standard,Europe,Delivered,6,453.79,0.26,2025-12-08,2025-12-09
+ORD00343,CUST6691,Sofa,Home,Credit Card,Standard,Europe,Pending,6,99.66,0.3,2025-12-09,2025-12-10
+ORD00344,CUST4051,Basketball,Electronics,Cash on Delivery,Express,Europe,Cancelled,5,309.64,0.18,2025-12-10,2025-12-11
+ORD00345,CUST1004,Sofa,Home,PayPal,Same-day,South America,Pending,5,205.83,0.12,2025-12-11,2025-12-12
+ORD00346,CUST6222,Basketball,Sports,Cash on Delivery,Express,South America,Delivered,3,25.34,0.07,2025-12-12,2025-12-13
+ORD00347,CUST6315,Basketball,Books,PayPal,Standard,North America,Delivered,2,176.91,0.08,2025-12-13,2025-12-14
+ORD00348,CUST5869,Laptop,Sports,Credit Card,Same-day,Europe,Delivered,7,136.29,0.14,2025-12-14,2025-12-15
+ORD00349,CUST1876,Shirt,Clothing,PayPal,Standard,North America,Delivered,1,344.62,0.11,2025-12-15,2025-12-16
+ORD00350,CUST8027,Basketball,Home,PayPal,Same-day,Europe,Pending,6,474.65,0.27,2025-12-16,2025-12-17
+ORD00351,CUST5142,Basketball,Home,Credit Card,Standard,North America,Delivered,6,137.68,0.11,2025-12-17,2025-12-18
+ORD00352,CUST7966,Book,Clothing,Credit Card,Same-day,North America,Delivered,3,406.68,0.11,2025-12-18,2025-12-19
+ORD00353,CUST8079,Shirt,Clothing,Cash on Delivery,Same-day,Africa,Cancelled,2,32.4,0.12,2025-12-19,2025-12-20
+ORD00354,CUST8987,Book,Books,Cash on Delivery,Standard,North America,Delivered,2,271.37,0.25,2025-12-20,2025-12-21
+ORD00355,CUST7799,Shirt,Home,Credit Card,Same-day,South America,Cancelled,9,39.92,0.2,2025-12-21,2025-12-22
+ORD00356,CUST5465,Book,Home,Credit Card,Express,North America,Delivered,5,467.35,0.18,2025-12-22,2025-12-23
+ORD00357,CUST1635,Basketball,Books,Credit Card,Standard,Europe,Delivered,7,384.34,0.1,2025-12-23,2025-12-24
+ORD00358,CUST2693,Basketball,Electronics,PayPal,Express,North America,Cancelled,5,330.69,0.25,2025-12-24,2025-12-25
+ORD00359,CUST5752,Laptop,Books,PayPal,Standard,Asia,Delivered,7,412.83,0.01,2025-12-25,2025-12-26
+ORD00360,CUST9311,Book,Sports,PayPal,Same-day,Europe,Pending,4,325.52,0.26,2025-12-26,2025-12-27
+ORD00361,CUST1830,Sofa,Home,Credit Card,Same-day,Asia,Pending,8,484.63,0.15,2025-12-27,2025-12-28
+ORD00362,CUST6177,Laptop,Clothing,Cash on Delivery,Same-day,Europe,Delivered,7,358.41,0.12,2025-12-28,2025-12-29
+ORD00363,CUST9932,Book,Sports,Credit Card,Standard,South America,Pending,5,462.71,0.15,2025-12-29,2025-12-30
+ORD00364,CUST9308,Book,Home,PayPal,Express,South America,Cancelled,6,260.98,0.2,2025-12-30,2025-12-31
+ORD00365,CUST6949,Laptop,Books,PayPal,Express,South America,Delivered,5,62.95,0.0,2025-12-31,2026-01-01
+ORD00366,CUST3838,Basketball,Sports,Credit Card,Standard,Asia,Delivered,7,266.45,0.26,2026-01-01,2026-01-02
+ORD00367,CUST2150,Book,Home,Credit Card,Standard,Africa,Cancelled,2,67.8,0.13,2026-01-02,2026-01-03
+ORD00368,CUST8560,Basketball,Electronics,PayPal,Express,Europe,Cancelled,5,298.28,0.1,2026-01-03,2026-01-04
+ORD00369,CUST2931,Laptop,Electronics,PayPal,Express,South America,Cancelled,3,243.83,0.04,2026-01-04,2026-01-05
+ORD00370,CUST2664,Basketball,Clothing,PayPal,Express,Europe,Delivered,9,313.17,0.13,2026-01-05,2026-01-06
+ORD00371,CUST2081,Shirt,Home,Credit Card,Express,Asia,Cancelled,6,9.97,0.15,2026-01-06,2026-01-07
+ORD00372,CUST1512,Sofa,Electronics,PayPal,Standard,Africa,Cancelled,3,101.45,0.12,2026-01-07,2026-01-08
+ORD00373,CUST8805,Book,Books,PayPal,Standard,Asia,Pending,7,248.21,0.2,2026-01-08,2026-01-09
+ORD00374,CUST6237,Sofa,Home,Cash on Delivery,Same-day,Europe,Pending,4,475.5,0.13,2026-01-09,2026-01-10
+ORD00375,CUST1559,Basketball,Books,Credit Card,Express,Africa,Delivered,3,194.89,0.29,2026-01-10,2026-01-11
+ORD00376,CUST4672,Book,Books,Cash on Delivery,Same-day,Africa,Pending,8,215.06,0.18,2026-01-11,2026-01-12
+ORD00377,CUST8404,Basketball,Electronics,Cash on Delivery,Standard,Asia,Pending,4,358.77,0.24,2026-01-12,2026-01-13
+ORD00378,CUST4343,Shirt,Home,PayPal,Standard,South America,Cancelled,1,303.88,0.03,2026-01-13,2026-01-14
+ORD00379,CUST5070,Laptop,Sports,Credit Card,Same-day,Europe,Cancelled,6,152.97,0.12,2026-01-14,2026-01-15
+ORD00380,CUST1580,Book,Electronics,PayPal,Express,North America,Pending,1,208.35,0.1,2026-01-15,2026-01-16
+ORD00381,CUST8004,Shirt,Electronics,Credit Card,Express,North America,Pending,5,112.76,0.17,2026-01-16,2026-01-17
+ORD00382,CUST9130,Shirt,Home,Cash on Delivery,Express,Asia,Pending,7,483.18,0.26,2026-01-17,2026-01-18
+ORD00383,CUST4147,Book,Home,Credit Card,Express,Europe,Delivered,6,69.66,0.02,2026-01-18,2026-01-19
+ORD00384,CUST5249,Basketball,Books,PayPal,Same-day,Europe,Delivered,2,189.06,0.02,2026-01-19,2026-01-20
+ORD00385,CUST2679,Shirt,Home,PayPal,Same-day,Asia,Delivered,4,17.79,0.26,2026-01-20,2026-01-21
+ORD00386,CUST4506,Sofa,Books,PayPal,Standard,Europe,Pending,2,114.78,0.06,2026-01-21,2026-01-22
+ORD00387,CUST8253,Shirt,Electronics,Credit Card,Express,South America,Pending,1,391.33,0.2,2026-01-22,2026-01-23
+ORD00388,CUST3744,Basketball,Clothing,Cash on Delivery,Express,Asia,Delivered,3,104.58,0.16,2026-01-23,2026-01-24
+ORD00389,CUST6188,Basketball,Sports,Cash on Delivery,Express,South America,Delivered,3,44.63,0.25,2026-01-24,2026-01-25
+ORD00390,CUST3141,Sofa,Electronics,Credit Card,Same-day,Europe,Pending,7,239.85,0.04,2026-01-25,2026-01-26
+ORD00391,CUST7617,Shirt,Home,PayPal,Express,Asia,Cancelled,1,9.93,0.04,2026-01-26,2026-01-27
+ORD00392,CUST3479,Basketball,Sports,Cash on Delivery,Same-day,Europe,Delivered,9,46.96,0.17,2026-01-27,2026-01-28
+ORD00393,CUST7484,Book,Clothing,PayPal,Express,Asia,Pending,6,404.77,0.28,2026-01-28,2026-01-29
+ORD00394,CUST8421,Laptop,Clothing,Credit Card,Express,Europe,Pending,4,386.88,0.12,2026-01-29,2026-01-30
+ORD00395,CUST5452,Laptop,Books,PayPal,Standard,South America,Cancelled,3,457.99,0.1,2026-01-30,2026-01-31
+ORD00396,CUST6881,Laptop,Sports,Cash on Delivery,Express,South America,Pending,3,427.99,0.18,2026-01-31,2026-02-01
+ORD00397,CUST7665,Shirt,Books,Cash on Delivery,Express,Europe,Pending,2,343.17,0.28,2026-02-01,2026-02-02
+ORD00398,CUST3849,Sofa,Electronics,PayPal,Standard,Asia,Delivered,2,30.9,0.25,2026-02-02,2026-02-03
+ORD00399,CUST8390,Basketball,Sports,Credit Card,Same-day,North America,Delivered,5,392.51,0.3,2026-02-03,2026-02-04
+ORD00400,CUST7905,Book,Electronics,PayPal,Same-day,South America,Cancelled,9,423.53,0.01,2026-02-04,2026-02-05
+ORD00401,CUST3489,Book,Books,Credit Card,Express,South America,Cancelled,2,400.55,0.03,2026-02-05,2026-02-06
+ORD00402,CUST5611,Shirt,Sports,PayPal,Same-day,North America,Pending,2,256.7,0.18,2026-02-06,2026-02-07
+ORD00403,CUST3839,Laptop,Books,Cash on Delivery,Express,Europe,Delivered,6,120.29,0.25,2026-02-07,2026-02-08
+ORD00404,CUST9527,Shirt,Sports,Credit Card,Standard,Asia,Cancelled,2,423.44,0.09,2026-02-08,2026-02-09
+ORD00405,CUST6878,Sofa,Books,Credit Card,Standard,Europe,Cancelled,4,364.95,0.07,2026-02-09,2026-02-10
+ORD00406,CUST7303,Sofa,Clothing,Credit Card,Express,Africa,Cancelled,6,490.48,0.24,2026-02-10,2026-02-11
+ORD00407,CUST1851,Basketball,Books,Cash on Delivery,Standard,South America,Pending,5,82.07,0.02,2026-02-11,2026-02-12
+ORD00408,CUST2687,Basketball,Clothing,PayPal,Standard,Africa,Delivered,1,116.7,0.11,2026-02-12,2026-02-13
+ORD00409,CUST7833,Sofa,Books,Cash on Delivery,Express,South America,Cancelled,6,109.84,0.15,2026-02-13,2026-02-14
+ORD00410,CUST3427,Sofa,Sports,Credit Card,Express,South America,Delivered,1,397.31,0.17,2026-02-14,2026-02-15
+ORD00411,CUST5000,Sofa,Sports,PayPal,Standard,Africa,Cancelled,3,97.52,0.22,2026-02-15,2026-02-16
+ORD00412,CUST6052,Shirt,Sports,Cash on Delivery,Same-day,Africa,Cancelled,5,38.0,0.11,2026-02-16,2026-02-17
+ORD00413,CUST3738,Sofa,Home,Credit Card,Same-day,Europe,Delivered,5,499.29,0.18,2026-02-17,2026-02-18
+ORD00414,CUST6732,Book,Electronics,Credit Card,Express,Africa,Delivered,6,17.28,0.18,2026-02-18,2026-02-19
+ORD00415,CUST6387,Laptop,Sports,Cash on Delivery,Express,Europe,Delivered,8,418.45,0.16,2026-02-19,2026-02-20
+ORD00416,CUST9002,Sofa,Clothing,Cash on Delivery,Same-day,Europe,Pending,5,185.86,0.19,2026-02-20,2026-02-21
+ORD00417,CUST6536,Laptop,Sports,Cash on Delivery,Standard,Europe,Cancelled,1,421.6,0.08,2026-02-21,2026-02-22
+ORD00418,CUST4913,Shirt,Home,Credit Card,Same-day,South America,Pending,5,279.54,0.03,2026-02-22,2026-02-23
+ORD00419,CUST2066,Laptop,Clothing,Cash on Delivery,Same-day,South America,Delivered,3,451.31,0.04,2026-02-23,2026-02-24
+ORD00420,CUST8723,Shirt,Home,Credit Card,Same-day,Africa,Cancelled,4,463.47,0.07,2026-02-24,2026-02-25
+ORD00421,CUST5380,Book,Clothing,Cash on Delivery,Same-day,South America,Pending,8,9.5,0.15,2026-02-25,2026-02-26
+ORD00422,CUST5107,Shirt,Books,Credit Card,Express,Africa,Cancelled,7,42.33,0.25,2026-02-26,2026-02-27
+ORD00423,CUST6726,Shirt,Electronics,Credit Card,Express,South America,Pending,5,128.93,0.21,2026-02-27,2026-02-28
+ORD00424,CUST4373,Basketball,Electronics,PayPal,Standard,Asia,Delivered,2,336.31,0.24,2026-02-28,2026-03-01
+ORD00425,CUST9945,Sofa,Home,Cash on Delivery,Standard,Asia,Pending,6,444.69,0.11,2026-03-01,2026-03-02
+ORD00426,CUST3082,Sofa,Electronics,Cash on Delivery,Standard,Africa,Cancelled,6,232.67,0.12,2026-03-02,2026-03-03
+ORD00427,CUST9967,Book,Home,Credit Card,Standard,South America,Cancelled,6,305.45,0.12,2026-03-03,2026-03-04
+ORD00428,CUST7748,Book,Home,Credit Card,Same-day,South America,Cancelled,9,98.31,0.06,2026-03-04,2026-03-05
+ORD00429,CUST1417,Sofa,Home,Credit Card,Express,Europe,Cancelled,8,403.46,0.02,2026-03-05,2026-03-06
+ORD00430,CUST9306,Basketball,Electronics,PayPal,Express,North America,Delivered,8,483.83,0.18,2026-03-06,2026-03-07
+ORD00431,CUST9808,Sofa,Home,PayPal,Standard,Africa,Pending,1,137.96,0.3,2026-03-07,2026-03-08
+ORD00432,CUST4974,Basketball,Electronics,Credit Card,Standard,North America,Delivered,5,249.94,0.05,2026-03-08,2026-03-09
+ORD00433,CUST4267,Book,Home,Cash on Delivery,Same-day,North America,Delivered,7,47.63,0.01,2026-03-09,2026-03-10
+ORD00434,CUST1825,Laptop,Sports,Cash on Delivery,Same-day,Africa,Delivered,6,281.77,0.23,2026-03-10,2026-03-11
+ORD00435,CUST8668,Book,Home,PayPal,Standard,South America,Cancelled,5,253.88,0.08,2026-03-11,2026-03-12
+ORD00436,CUST6745,Book,Clothing,PayPal,Express,Africa,Cancelled,8,76.5,0.25,2026-03-12,2026-03-13
+ORD00437,CUST1412,Shirt,Home,Credit Card,Express,North America,Cancelled,3,223.82,0.21,2026-03-13,2026-03-14
+ORD00438,CUST8543,Shirt,Books,Cash on Delivery,Express,South America,Pending,6,170.38,0.28,2026-03-14,2026-03-15
+ORD00439,CUST8587,Shirt,Home,Credit Card,Standard,Asia,Cancelled,5,263.31,0.12,2026-03-15,2026-03-16
+ORD00440,CUST1728,Shirt,Clothing,PayPal,Express,Africa,Pending,8,294.9,0.2,2026-03-16,2026-03-17
+ORD00441,CUST8164,Basketball,Clothing,Cash on Delivery,Same-day,Africa,Cancelled,4,9.21,0.14,2026-03-17,2026-03-18
+ORD00442,CUST9867,Sofa,Electronics,Cash on Delivery,Same-day,South America,Cancelled,8,381.7,0.19,2026-03-18,2026-03-19
+ORD00443,CUST6988,Laptop,Sports,PayPal,Standard,Asia,Delivered,2,357.94,0.13,2026-03-19,2026-03-20
+ORD00444,CUST3504,Book,Home,Credit Card,Same-day,Asia,Delivered,9,186.31,0.06,2026-03-20,2026-03-21
+ORD00445,CUST3967,Basketball,Electronics,Credit Card,Standard,South America,Delivered,9,31.2,0.15,2026-03-21,2026-03-22
+ORD00446,CUST3786,Laptop,Sports,Cash on Delivery,Express,Europe,Pending,6,378.69,0.16,2026-03-22,2026-03-23
+ORD00447,CUST2122,Basketball,Home,PayPal,Express,Africa,Pending,4,477.81,0.24,2026-03-23,2026-03-24
+ORD00448,CUST5079,Basketball,Books,Cash on Delivery,Express,Africa,Cancelled,4,123.88,0.22,2026-03-24,2026-03-25
+ORD00449,CUST2571,Book,Home,PayPal,Same-day,North America,Pending,6,165.14,0.2,2026-03-25,2026-03-26
+ORD00450,CUST6073,Sofa,Clothing,Credit Card,Standard,South America,Cancelled,5,95.99,0.03,2026-03-26,2026-03-27
+ORD00451,CUST6104,Shirt,Clothing,PayPal,Express,North America,Pending,6,290.58,0.22,2026-03-27,2026-03-28
+ORD00452,CUST3143,Sofa,Books,Credit Card,Standard,North America,Pending,7,81.65,0.15,2026-03-28,2026-03-29
+ORD00453,CUST7806,Book,Electronics,PayPal,Express,Asia,Pending,7,181.32,0.27,2026-03-29,2026-03-30
+ORD00454,CUST8357,Book,Sports,Cash on Delivery,Same-day,Africa,Delivered,9,350.02,0.28,2026-03-30,2026-03-31
+ORD00455,CUST4440,Book,Home,Credit Card,Same-day,North America,Pending,8,282.26,0.02,2026-03-31,2026-04-01
+ORD00456,CUST4766,Laptop,Clothing,Cash on Delivery,Standard,Asia,Delivered,6,196.3,0.25,2026-04-01,2026-04-02
+ORD00457,CUST6644,Sofa,Electronics,Cash on Delivery,Same-day,South America,Delivered,6,213.02,0.01,2026-04-02,2026-04-03
+ORD00458,CUST3914,Sofa,Books,Credit Card,Same-day,North America,Pending,5,283.24,0.11,2026-04-03,2026-04-04
+ORD00459,CUST5968,Basketball,Clothing,Credit Card,Standard,Africa,Cancelled,1,7.9,0.16,2026-04-04,2026-04-05
+ORD00460,CUST6917,Basketball,Books,Cash on Delivery,Express,North America,Cancelled,9,43.86,0.04,2026-04-05,2026-04-06
+ORD00461,CUST9787,Basketball,Home,Cash on Delivery,Same-day,South America,Cancelled,9,441.22,0.22,2026-04-06,2026-04-07
+ORD00462,CUST1728,Book,Sports,Cash on Delivery,Standard,North America,Pending,9,43.55,0.0,2026-04-07,2026-04-08
+ORD00463,CUST2365,Sofa,Clothing,Cash on Delivery,Same-day,Africa,Cancelled,8,354.87,0.05,2026-04-08,2026-04-09
+ORD00464,CUST5492,Book,Clothing,Credit Card,Same-day,Asia,Delivered,3,460.42,0.17,2026-04-09,2026-04-10
+ORD00465,CUST1698,Laptop,Home,Credit Card,Same-day,Africa,Cancelled,1,138.99,0.21,2026-04-10,2026-04-11
+ORD00466,CUST8186,Basketball,Electronics,Cash on Delivery,Same-day,Asia,Pending,8,188.39,0.27,2026-04-11,2026-04-12
+ORD00467,CUST1395,Book,Sports,PayPal,Standard,Europe,Cancelled,7,286.62,0.21,2026-04-12,2026-04-13
+ORD00468,CUST8400,Book,Clothing,PayPal,Standard,Africa,Delivered,5,441.45,0.2,2026-04-13,2026-04-14
+ORD00469,CUST9082,Laptop,Sports,Credit Card,Standard,Africa,Pending,7,471.24,0.12,2026-04-14,2026-04-15
+ORD00470,CUST5171,Shirt,Clothing,Cash on Delivery,Same-day,South America,Cancelled,4,371.08,0.0,2026-04-15,2026-04-16
+ORD00471,CUST5360,Sofa,Sports,Cash on Delivery,Same-day,North America,Pending,9,47.88,0.04,2026-04-16,2026-04-17
+ORD00472,CUST3502,Shirt,Books,Credit Card,Same-day,Asia,Pending,2,336.23,0.16,2026-04-17,2026-04-18
+ORD00473,CUST1717,Basketball,Clothing,PayPal,Standard,Asia,Pending,9,208.1,0.2,2026-04-18,2026-04-19
+ORD00474,CUST3782,Book,Sports,PayPal,Same-day,South America,Cancelled,9,238.0,0.13,2026-04-19,2026-04-20
+ORD00475,CUST5946,Laptop,Electronics,PayPal,Express,South America,Pending,5,29.33,0.22,2026-04-20,2026-04-21
+ORD00476,CUST6486,Laptop,Books,Credit Card,Same-day,North America,Cancelled,1,99.58,0.16,2026-04-21,2026-04-22
+ORD00477,CUST9335,Sofa,Books,PayPal,Express,North America,Delivered,7,396.3,0.02,2026-04-22,2026-04-23
+ORD00478,CUST5980,Shirt,Electronics,Credit Card,Same-day,Africa,Cancelled,4,229.71,0.06,2026-04-23,2026-04-24
+ORD00479,CUST8266,Sofa,Sports,Credit Card,Standard,Europe,Delivered,9,154.32,0.25,2026-04-24,2026-04-25
+ORD00480,CUST5491,Book,Home,Cash on Delivery,Same-day,North America,Cancelled,6,195.09,0.22,2026-04-25,2026-04-26
+ORD00481,CUST8192,Sofa,Electronics,PayPal,Express,South America,Pending,3,427.93,0.27,2026-04-26,2026-04-27
+ORD00482,CUST6588,Laptop,Sports,Credit Card,Express,North America,Cancelled,6,375.75,0.04,2026-04-27,2026-04-28
+ORD00483,CUST8651,Laptop,Electronics,PayPal,Same-day,Asia,Pending,6,139.8,0.3,2026-04-28,2026-04-29
+ORD00484,CUST4636,Basketball,Electronics,PayPal,Express,Europe,Delivered,5,63.16,0.06,2026-04-29,2026-04-30
+ORD00485,CUST2167,Basketball,Clothing,Cash on Delivery,Express,Africa,Cancelled,2,129.74,0.0,2026-04-30,2026-05-01
+ORD00486,CUST2062,Book,Sports,PayPal,Standard,Asia,Pending,2,460.77,0.3,2026-05-01,2026-05-02
+ORD00487,CUST3156,Shirt,Home,Cash on Delivery,Same-day,Asia,Delivered,7,292.89,0.08,2026-05-02,2026-05-03
+ORD00488,CUST8860,Sofa,Clothing,Credit Card,Same-day,Europe,Delivered,2,269.07,0.2,2026-05-03,2026-05-04
+ORD00489,CUST6161,Book,Electronics,PayPal,Same-day,Africa,Cancelled,6,300.21,0.05,2026-05-04,2026-05-05
+ORD00490,CUST6305,Basketball,Electronics,Credit Card,Express,South America,Delivered,5,186.18,0.17,2026-05-05,2026-05-06
+ORD00491,CUST7541,Sofa,Electronics,PayPal,Same-day,Africa,Pending,4,404.52,0.27,2026-05-06,2026-05-07
+ORD00492,CUST5729,Basketball,Sports,Credit Card,Same-day,North America,Delivered,7,264.03,0.1,2026-05-07,2026-05-08
+ORD00493,CUST8330,Sofa,Sports,PayPal,Standard,Asia,Delivered,8,62.79,0.2,2026-05-08,2026-05-09
+ORD00494,CUST6334,Shirt,Clothing,PayPal,Standard,North America,Pending,4,68.89,0.06,2026-05-09,2026-05-10
+ORD00495,CUST9924,Book,Home,PayPal,Standard,South America,Delivered,1,270.75,0.19,2026-05-10,2026-05-11
+ORD00496,CUST5330,Sofa,Clothing,PayPal,Express,North America,Delivered,1,468.6,0.1,2026-05-11,2026-05-12
+ORD00497,CUST9010,Laptop,Books,PayPal,Same-day,Africa,Delivered,1,157.63,0.06,2026-05-12,2026-05-13
+ORD00498,CUST7801,Laptop,Electronics,PayPal,Standard,North America,Delivered,1,435.42,0.09,2026-05-13,2026-05-14
+ORD00499,CUST5846,Sofa,Electronics,PayPal,Standard,South America,Pending,5,383.23,0.05,2026-05-14,2026-05-15
+ORD00500,CUST7731,Sofa,Electronics,PayPal,Standard,South America,Delivered,4,127.67,0.27,2026-05-15,2026-05-16
+ORD00501,CUST8241,Sofa,Clothing,PayPal,Same-day,South America,Pending,9,22.99,0.12,2026-05-16,2026-05-17
+ORD00502,CUST1953,Laptop,Clothing,Credit Card,Same-day,Africa,Delivered,3,55.41,0.07,2026-05-17,2026-05-18
+ORD00503,CUST3539,Laptop,Electronics,Cash on Delivery,Same-day,South America,Delivered,7,365.6,0.13,2026-05-18,2026-05-19
+ORD00504,CUST8056,Sofa,Clothing,PayPal,Express,Asia,Delivered,8,103.84,0.1,2026-05-19,2026-05-20
+ORD00505,CUST2542,Basketball,Sports,Cash on Delivery,Express,South America,Delivered,6,188.78,0.22,2026-05-20,2026-05-21
+ORD00506,CUST6293,Basketball,Sports,PayPal,Standard,North America,Pending,1,253.34,0.29,2026-05-21,2026-05-22
+ORD00507,CUST2191,Shirt,Clothing,PayPal,Same-day,North America,Pending,8,364.11,0.13,2026-05-22,2026-05-23
+ORD00508,CUST7313,Book,Electronics,Credit Card,Standard,North America,Pending,3,61.05,0.26,2026-05-23,2026-05-24
+ORD00509,CUST7938,Basketball,Clothing,Credit Card,Same-day,Africa,Cancelled,8,206.15,0.17,2026-05-24,2026-05-25
+ORD00510,CUST3681,Laptop,Clothing,Cash on Delivery,Same-day,North America,Delivered,4,245.11,0.05,2026-05-25,2026-05-26
+ORD00511,CUST2540,Basketball,Clothing,Credit Card,Same-day,Africa,Delivered,8,272.71,0.21,2026-05-26,2026-05-27
+ORD00512,CUST7172,Shirt,Books,Credit Card,Express,Africa,Pending,1,410.09,0.15,2026-05-27,2026-05-28
+ORD00513,CUST6541,Shirt,Sports,Cash on Delivery,Express,South America,Cancelled,3,89.98,0.2,2026-05-28,2026-05-29
+ORD00514,CUST2365,Book,Home,Credit Card,Same-day,Asia,Delivered,6,404.88,0.27,2026-05-29,2026-05-30
+ORD00515,CUST9691,Basketball,Home,PayPal,Standard,South America,Pending,9,347.97,0.13,2026-05-30,2026-05-31
+ORD00516,CUST9702,Laptop,Books,Cash on Delivery,Same-day,South America,Delivered,2,280.16,0.27,2026-05-31,2026-06-01
+ORD00517,CUST8494,Laptop,Clothing,Cash on Delivery,Same-day,Africa,Delivered,1,351.27,0.23,2026-06-01,2026-06-02
+ORD00518,CUST5312,Sofa,Books,PayPal,Standard,Africa,Pending,3,208.95,0.15,2026-06-02,2026-06-03
+ORD00519,CUST2324,Laptop,Books,Credit Card,Same-day,North America,Pending,4,73.51,0.18,2026-06-03,2026-06-04
+ORD00520,CUST4141,Book,Electronics,Cash on Delivery,Standard,North America,Delivered,5,334.55,0.1,2026-06-04,2026-06-05
+ORD00521,CUST8419,Book,Sports,Cash on Delivery,Express,South America,Delivered,3,264.71,0.3,2026-06-05,2026-06-06
+ORD00522,CUST4486,Laptop,Home,PayPal,Express,Europe,Pending,2,321.49,0.2,2026-06-06,2026-06-07
+ORD00523,CUST2810,Laptop,Clothing,PayPal,Standard,Europe,Delivered,2,172.31,0.01,2026-06-07,2026-06-08
+ORD00524,CUST7588,Sofa,Home,Credit Card,Express,North America,Delivered,7,453.9,0.1,2026-06-08,2026-06-09
+ORD00525,CUST3923,Laptop,Home,Cash on Delivery,Express,Europe,Pending,9,295.75,0.19,2026-06-09,2026-06-10
+ORD00526,CUST6301,Sofa,Sports,Credit Card,Standard,North America,Delivered,2,47.27,0.02,2026-06-10,2026-06-11
+ORD00527,CUST5186,Sofa,Home,Credit Card,Express,Africa,Delivered,7,227.65,0.01,2026-06-11,2026-06-12
+ORD00528,CUST9905,Laptop,Home,PayPal,Same-day,South America,Cancelled,7,379.4,0.14,2026-06-12,2026-06-13
+ORD00529,CUST6977,Shirt,Books,Cash on Delivery,Same-day,Asia,Pending,7,398.1,0.1,2026-06-13,2026-06-14
+ORD00530,CUST5268,Shirt,Sports,Cash on Delivery,Standard,South America,Cancelled,3,249.83,0.13,2026-06-14,2026-06-15
+ORD00531,CUST5748,Sofa,Electronics,Cash on Delivery,Express,North America,Cancelled,7,447.9,0.08,2026-06-15,2026-06-16
+ORD00532,CUST5849,Laptop,Clothing,PayPal,Same-day,North America,Cancelled,1,137.5,0.05,2026-06-16,2026-06-17
+ORD00533,CUST4709,Shirt,Home,PayPal,Same-day,South America,Delivered,1,208.25,0.21,2026-06-17,2026-06-18
+ORD00534,CUST7619,Laptop,Clothing,PayPal,Express,North America,Delivered,5,449.81,0.15,2026-06-18,2026-06-19
+ORD00535,CUST9647,Laptop,Electronics,PayPal,Express,Europe,Cancelled,2,448.65,0.06,2026-06-19,2026-06-20
+ORD00536,CUST4072,Laptop,Clothing,PayPal,Same-day,Europe,Cancelled,9,344.43,0.1,2026-06-20,2026-06-21
+ORD00537,CUST7530,Basketball,Electronics,Cash on Delivery,Same-day,North America,Cancelled,7,430.2,0.18,2026-06-21,2026-06-22
+ORD00538,CUST1504,Laptop,Books,Credit Card,Standard,North America,Delivered,4,48.94,0.02,2026-06-22,2026-06-23
+ORD00539,CUST2214,Basketball,Home,Cash on Delivery,Standard,Europe,Cancelled,4,433.17,0.04,2026-06-23,2026-06-24
+ORD00540,CUST2531,Sofa,Electronics,Credit Card,Same-day,North America,Cancelled,2,163.71,0.02,2026-06-24,2026-06-25
+ORD00541,CUST8576,Shirt,Clothing,PayPal,Standard,North America,Pending,5,93.27,0.24,2026-06-25,2026-06-26
+ORD00542,CUST1823,Shirt,Home,Credit Card,Same-day,South America,Pending,4,123.49,0.23,2026-06-26,2026-06-27
+ORD00543,CUST1928,Shirt,Books,Cash on Delivery,Same-day,Asia,Delivered,1,211.89,0.23,2026-06-27,2026-06-28
+ORD00544,CUST6029,Shirt,Home,Cash on Delivery,Standard,Europe,Pending,8,129.34,0.21,2026-06-28,2026-06-29
+ORD00545,CUST1133,Shirt,Electronics,Credit Card,Standard,South America,Pending,3,163.68,0.2,2026-06-29,2026-06-30
+ORD00546,CUST3105,Shirt,Books,PayPal,Express,Asia,Pending,6,71.81,0.14,2026-06-30,2026-07-01
+ORD00547,CUST4627,Shirt,Clothing,PayPal,Express,North America,Delivered,4,151.61,0.19,2026-07-01,2026-07-02
+ORD00548,CUST7316,Sofa,Books,Cash on Delivery,Express,North America,Pending,9,288.28,0.01,2026-07-02,2026-07-03
+ORD00549,CUST2852,Laptop,Books,Credit Card,Same-day,South America,Delivered,7,223.72,0.19,2026-07-03,2026-07-04
+ORD00550,CUST5910,Book,Sports,PayPal,Standard,North America,Cancelled,9,176.63,0.23,2026-07-04,2026-07-05
+ORD00551,CUST5175,Basketball,Books,PayPal,Same-day,Africa,Pending,3,374.49,0.15,2026-07-05,2026-07-06
+ORD00552,CUST6348,Book,Books,Cash on Delivery,Standard,South America,Delivered,1,447.29,0.11,2026-07-06,2026-07-07
+ORD00553,CUST7190,Book,Home,PayPal,Same-day,Asia,Pending,5,379.61,0.08,2026-07-07,2026-07-08
+ORD00554,CUST2256,Laptop,Clothing,Credit Card,Express,South America,Cancelled,3,169.34,0.19,2026-07-08,2026-07-09
+ORD00555,CUST4376,Laptop,Home,Cash on Delivery,Express,Europe,Delivered,6,373.5,0.21,2026-07-09,2026-07-10
+ORD00556,CUST6645,Laptop,Home,Cash on Delivery,Express,South America,Delivered,8,80.23,0.26,2026-07-10,2026-07-11
+ORD00557,CUST4486,Shirt,Electronics,Credit Card,Same-day,North America,Delivered,4,69.51,0.1,2026-07-11,2026-07-12
+ORD00558,CUST4584,Sofa,Home,Cash on Delivery,Standard,North America,Cancelled,5,176.09,0.23,2026-07-12,2026-07-13
+ORD00559,CUST9053,Shirt,Sports,PayPal,Standard,Africa,Cancelled,5,404.81,0.17,2026-07-13,2026-07-14
+ORD00560,CUST4330,Sofa,Sports,PayPal,Express,Africa,Cancelled,4,126.94,0.26,2026-07-14,2026-07-15
+ORD00561,CUST3703,Sofa,Electronics,Credit Card,Express,Africa,Delivered,4,36.31,0.16,2026-07-15,2026-07-16
+ORD00562,CUST9662,Book,Clothing,PayPal,Express,Asia,Cancelled,4,70.2,0.16,2026-07-16,2026-07-17
+ORD00563,CUST9120,Book,Clothing,Credit Card,Express,Africa,Pending,4,430.08,0.17,2026-07-17,2026-07-18
+ORD00564,CUST8114,Sofa,Home,Credit Card,Standard,Asia,Cancelled,4,318.72,0.22,2026-07-18,2026-07-19
+ORD00565,CUST2353,Sofa,Home,PayPal,Same-day,Africa,Delivered,5,130.33,0.29,2026-07-19,2026-07-20
+ORD00566,CUST6063,Shirt,Home,Credit Card,Same-day,Asia,Pending,2,279.87,0.02,2026-07-20,2026-07-21
+ORD00567,CUST9549,Shirt,Clothing,PayPal,Same-day,South America,Cancelled,2,266.15,0.02,2026-07-21,2026-07-22
+ORD00568,CUST8575,Book,Books,Cash on Delivery,Same-day,South America,Pending,9,329.44,0.28,2026-07-22,2026-07-23
+ORD00569,CUST1667,Laptop,Sports,Cash on Delivery,Express,North America,Pending,2,120.43,0.16,2026-07-23,2026-07-24
+ORD00570,CUST5468,Sofa,Books,Credit Card,Express,Asia,Delivered,6,432.88,0.18,2026-07-24,2026-07-25
+ORD00571,CUST7819,Shirt,Books,PayPal,Express,Europe,Pending,2,158.14,0.14,2026-07-25,2026-07-26
+ORD00572,CUST4719,Book,Clothing,PayPal,Same-day,North America,Pending,5,348.6,0.03,2026-07-26,2026-07-27
+ORD00573,CUST3745,Shirt,Books,Cash on Delivery,Express,South America,Delivered,4,12.98,0.23,2026-07-27,2026-07-28
+ORD00574,CUST8483,Sofa,Electronics,Cash on Delivery,Express,Asia,Delivered,7,189.47,0.22,2026-07-28,2026-07-29
+ORD00575,CUST1539,Sofa,Home,PayPal,Standard,Africa,Delivered,7,179.1,0.09,2026-07-29,2026-07-30
+ORD00576,CUST5964,Basketball,Electronics,Credit Card,Standard,Europe,Pending,6,274.02,0.09,2026-07-30,2026-07-31
+ORD00577,CUST5835,Laptop,Sports,Cash on Delivery,Express,South America,Pending,5,41.0,0.25,2026-07-31,2026-08-01
+ORD00578,CUST4775,Basketball,Home,Credit Card,Standard,North America,Pending,1,396.12,0.02,2026-08-01,2026-08-02
+ORD00579,CUST7042,Book,Books,Credit Card,Standard,Asia,Delivered,3,112.8,0.26,2026-08-02,2026-08-03
+ORD00580,CUST8102,Shirt,Sports,Cash on Delivery,Express,Europe,Cancelled,9,340.13,0.08,2026-08-03,2026-08-04
+ORD00581,CUST8312,Book,Home,Credit Card,Express,Asia,Pending,1,402.59,0.18,2026-08-04,2026-08-05
+ORD00582,CUST6320,Sofa,Books,Credit Card,Express,Africa,Cancelled,5,283.13,0.28,2026-08-05,2026-08-06
+ORD00583,CUST7132,Basketball,Electronics,PayPal,Express,North America,Delivered,2,371.74,0.2,2026-08-06,2026-08-07
+ORD00584,CUST8891,Basketball,Home,Credit Card,Same-day,Asia,Pending,4,332.62,0.12,2026-08-07,2026-08-08
+ORD00585,CUST3779,Basketball,Books,PayPal,Same-day,South America,Cancelled,1,180.99,0.21,2026-08-08,2026-08-09
+ORD00586,CUST1924,Book,Electronics,Cash on Delivery,Express,North America,Pending,3,405.38,0.1,2026-08-09,2026-08-10
+ORD00587,CUST2581,Sofa,Sports,Cash on Delivery,Standard,South America,Pending,7,150.88,0.08,2026-08-10,2026-08-11
+ORD00588,CUST8714,Shirt,Sports,PayPal,Express,Asia,Pending,3,287.75,0.3,2026-08-11,2026-08-12
+ORD00589,CUST4324,Shirt,Sports,Cash on Delivery,Express,North America,Cancelled,4,373.97,0.23,2026-08-12,2026-08-13
+ORD00590,CUST6713,Book,Sports,Credit Card,Standard,South America,Delivered,2,192.58,0.19,2026-08-13,2026-08-14
+ORD00591,CUST8026,Basketball,Clothing,Credit Card,Same-day,Africa,Pending,3,154.87,0.11,2026-08-14,2026-08-15
+ORD00592,CUST1255,Laptop,Home,Credit Card,Express,Africa,Delivered,9,232.38,0.01,2026-08-15,2026-08-16
+ORD00593,CUST5804,Book,Home,Cash on Delivery,Express,Asia,Delivered,3,409.89,0.01,2026-08-16,2026-08-17
+ORD00594,CUST2838,Book,Clothing,Credit Card,Same-day,North America,Cancelled,5,465.31,0.17,2026-08-17,2026-08-18
+ORD00595,CUST1009,Sofa,Books,Cash on Delivery,Same-day,Europe,Cancelled,2,274.82,0.23,2026-08-18,2026-08-19
+ORD00596,CUST3871,Shirt,Books,Credit Card,Standard,North America,Delivered,4,332.43,0.16,2026-08-19,2026-08-20
+ORD00597,CUST9989,Book,Sports,PayPal,Same-day,Africa,Pending,7,452.12,0.25,2026-08-20,2026-08-21
+ORD00598,CUST8409,Book,Electronics,Cash on Delivery,Same-day,South America,Cancelled,7,53.78,0.01,2026-08-21,2026-08-22
+ORD00599,CUST8418,Basketball,Books,Cash on Delivery,Same-day,Europe,Pending,3,119.88,0.11,2026-08-22,2026-08-23
+ORD00600,CUST6124,Basketball,Electronics,Credit Card,Standard,Asia,Pending,5,355.91,0.07,2026-08-23,2026-08-24
+ORD00601,CUST2015,Laptop,Home,Cash on Delivery,Same-day,Europe,Pending,1,412.75,0.13,2026-08-24,2026-08-25
+ORD00602,CUST3193,Sofa,Electronics,Cash on Delivery,Same-day,Asia,Delivered,1,429.23,0.02,2026-08-25,2026-08-26
+ORD00603,CUST9415,Laptop,Home,PayPal,Standard,Europe,Pending,5,210.48,0.29,2026-08-26,2026-08-27
+ORD00604,CUST8449,Basketball,Clothing,PayPal,Same-day,Asia,Delivered,9,49.22,0.07,2026-08-27,2026-08-28
+ORD00605,CUST5158,Shirt,Clothing,Credit Card,Same-day,Asia,Delivered,1,221.7,0.28,2026-08-28,2026-08-29
+ORD00606,CUST4925,Basketball,Sports,PayPal,Standard,Europe,Pending,1,119.21,0.13,2026-08-29,2026-08-30
+ORD00607,CUST7970,Sofa,Books,Credit Card,Express,Europe,Pending,4,149.14,0.3,2026-08-30,2026-08-31
+ORD00608,CUST7938,Basketball,Sports,Credit Card,Standard,Asia,Pending,4,387.27,0.17,2026-08-31,2026-09-01
+ORD00609,CUST5784,Sofa,Home,Credit Card,Same-day,Africa,Pending,2,42.39,0.28,2026-09-01,2026-09-02
+ORD00610,CUST5000,Sofa,Sports,Cash on Delivery,Same-day,Europe,Delivered,9,414.65,0.0,2026-09-02,2026-09-03
+ORD00611,CUST2633,Sofa,Electronics,PayPal,Same-day,North America,Pending,9,216.7,0.22,2026-09-03,2026-09-04
+ORD00612,CUST8266,Sofa,Home,Credit Card,Standard,South America,Pending,2,300.05,0.27,2026-09-04,2026-09-05
+ORD00613,CUST9702,Sofa,Clothing,PayPal,Same-day,Asia,Delivered,9,49.38,0.04,2026-09-05,2026-09-06
+ORD00614,CUST1384,Shirt,Books,Credit Card,Same-day,Asia,Cancelled,6,171.99,0.03,2026-09-06,2026-09-07
+ORD00615,CUST1404,Laptop,Home,PayPal,Standard,South America,Cancelled,8,49.4,0.13,2026-09-07,2026-09-08
+ORD00616,CUST9175,Book,Home,PayPal,Express,Africa,Delivered,4,480.96,0.28,2026-09-08,2026-09-09
+ORD00617,CUST3000,Laptop,Electronics,Credit Card,Express,South America,Cancelled,2,404.59,0.16,2026-09-09,2026-09-10
+ORD00618,CUST6989,Sofa,Books,Cash on Delivery,Same-day,Europe,Delivered,2,232.52,0.16,2026-09-10,2026-09-11
+ORD00619,CUST2460,Shirt,Clothing,PayPal,Standard,South America,Pending,9,115.68,0.04,2026-09-11,2026-09-12
+ORD00620,CUST8190,Basketball,Home,Cash on Delivery,Same-day,Asia,Pending,1,467.06,0.0,2026-09-12,2026-09-13
+ORD00621,CUST8140,Shirt,Home,Cash on Delivery,Standard,South America,Cancelled,7,175.58,0.24,2026-09-13,2026-09-14
+ORD00622,CUST4636,Sofa,Electronics,Credit Card,Standard,North America,Pending,3,84.69,0.03,2026-09-14,2026-09-15
+ORD00623,CUST5809,Shirt,Sports,Credit Card,Express,Europe,Cancelled,3,283.77,0.19,2026-09-15,2026-09-16
+ORD00624,CUST5178,Shirt,Clothing,Credit Card,Express,South America,Cancelled,2,472.17,0.27,2026-09-16,2026-09-17
+ORD00625,CUST8245,Sofa,Books,PayPal,Standard,Asia,Pending,6,6.9,0.06,2026-09-17,2026-09-18
+ORD00626,CUST7600,Shirt,Home,Credit Card,Same-day,Europe,Pending,2,122.87,0.2,2026-09-18,2026-09-19
+ORD00627,CUST6997,Book,Home,Credit Card,Express,Asia,Cancelled,4,469.53,0.02,2026-09-19,2026-09-20
+ORD00628,CUST3048,Book,Clothing,PayPal,Same-day,Africa,Pending,9,89.69,0.18,2026-09-20,2026-09-21
+ORD00629,CUST5780,Shirt,Sports,PayPal,Express,North America,Delivered,9,61.06,0.05,2026-09-21,2026-09-22
+ORD00630,CUST1716,Basketball,Home,Credit Card,Express,Africa,Pending,6,287.24,0.22,2026-09-22,2026-09-23
+ORD00631,CUST8939,Sofa,Clothing,Credit Card,Same-day,North America,Pending,4,431.61,0.09,2026-09-23,2026-09-24
+ORD00632,CUST6565,Book,Electronics,Credit Card,Express,South America,Delivered,7,241.17,0.14,2026-09-24,2026-09-25
+ORD00633,CUST5544,Basketball,Sports,Credit Card,Express,Europe,Pending,1,497.31,0.18,2026-09-25,2026-09-26
+ORD00634,CUST5976,Shirt,Books,Cash on Delivery,Same-day,South America,Pending,4,341.19,0.05,2026-09-26,2026-09-27
+ORD00635,CUST4419,Basketball,Home,Cash on Delivery,Express,North America,Cancelled,5,41.67,0.22,2026-09-27,2026-09-28
+ORD00636,CUST8239,Laptop,Clothing,Credit Card,Express,North America,Pending,8,496.45,0.09,2026-09-28,2026-09-29
+ORD00637,CUST1249,Book,Electronics,Cash on Delivery,Express,North America,Pending,2,206.91,0.2,2026-09-29,2026-09-30
+ORD00638,CUST9865,Shirt,Books,PayPal,Same-day,Asia,Delivered,5,147.26,0.05,2026-09-30,2026-10-01
+ORD00639,CUST1770,Sofa,Clothing,Cash on Delivery,Standard,Europe,Cancelled,6,281.15,0.21,2026-10-01,2026-10-02
+ORD00640,CUST5363,Shirt,Clothing,Cash on Delivery,Same-day,South America,Cancelled,5,155.63,0.04,2026-10-02,2026-10-03
+ORD00641,CUST2077,Sofa,Books,Credit Card,Standard,South America,Cancelled,9,47.8,0.13,2026-10-03,2026-10-04
+ORD00642,CUST9427,Shirt,Electronics,Cash on Delivery,Express,Africa,Pending,1,5.71,0.07,2026-10-04,2026-10-05
+ORD00643,CUST9580,Basketball,Electronics,Cash on Delivery,Standard,North America,Cancelled,3,227.54,0.22,2026-10-05,2026-10-06
+ORD00644,CUST8901,Basketball,Sports,Cash on Delivery,Same-day,North America,Delivered,2,419.25,0.08,2026-10-06,2026-10-07
+ORD00645,CUST5858,Basketball,Home,Cash on Delivery,Same-day,North America,Cancelled,3,288.3,0.26,2026-10-07,2026-10-08
+ORD00646,CUST7544,Laptop,Books,PayPal,Express,South America,Delivered,9,499.61,0.27,2026-10-08,2026-10-09
+ORD00647,CUST5719,Sofa,Books,Credit Card,Standard,Africa,Cancelled,9,146.99,0.06,2026-10-09,2026-10-10
+ORD00648,CUST3814,Basketball,Books,Credit Card,Express,Asia,Cancelled,2,143.83,0.18,2026-10-10,2026-10-11
+ORD00649,CUST4374,Laptop,Electronics,PayPal,Express,Europe,Delivered,3,84.08,0.03,2026-10-11,2026-10-12
+ORD00650,CUST2252,Sofa,Home,Cash on Delivery,Same-day,Asia,Cancelled,4,86.21,0.12,2026-10-12,2026-10-13
+ORD00651,CUST7996,Shirt,Sports,PayPal,Standard,South America,Cancelled,9,146.17,0.21,2026-10-13,2026-10-14
+ORD00652,CUST5673,Laptop,Clothing,Cash on Delivery,Standard,North America,Cancelled,3,397.46,0.2,2026-10-14,2026-10-15
+ORD00653,CUST5530,Book,Clothing,PayPal,Standard,Europe,Pending,7,453.35,0.19,2026-10-15,2026-10-16
+ORD00654,CUST7881,Laptop,Books,Credit Card,Standard,South America,Delivered,3,487.67,0.08,2026-10-16,2026-10-17
+ORD00655,CUST7949,Laptop,Home,Credit Card,Express,South America,Cancelled,7,119.98,0.11,2026-10-17,2026-10-18
+ORD00656,CUST7241,Sofa,Electronics,Credit Card,Express,South America,Delivered,7,441.24,0.03,2026-10-18,2026-10-19
+ORD00657,CUST9017,Shirt,Home,Cash on Delivery,Same-day,Europe,Delivered,9,167.49,0.22,2026-10-19,2026-10-20
+ORD00658,CUST7941,Book,Home,Cash on Delivery,Express,Europe,Delivered,2,60.86,0.15,2026-10-20,2026-10-21
+ORD00659,CUST8002,Basketball,Electronics,PayPal,Express,Africa,Cancelled,6,435.66,0.21,2026-10-21,2026-10-22
+ORD00660,CUST2331,Basketball,Books,PayPal,Same-day,Africa,Cancelled,9,319.87,0.07,2026-10-22,2026-10-23
+ORD00661,CUST5261,Laptop,Home,Credit Card,Same-day,Asia,Delivered,2,86.54,0.1,2026-10-23,2026-10-24
+ORD00662,CUST8648,Sofa,Clothing,Cash on Delivery,Same-day,Europe,Pending,2,217.77,0.1,2026-10-24,2026-10-25
+ORD00663,CUST6115,Sofa,Electronics,PayPal,Express,Europe,Delivered,5,147.19,0.01,2026-10-25,2026-10-26
+ORD00664,CUST5637,Basketball,Sports,Cash on Delivery,Express,Europe,Pending,8,369.71,0.1,2026-10-26,2026-10-27
+ORD00665,CUST5854,Book,Books,Cash on Delivery,Same-day,Africa,Delivered,9,229.44,0.24,2026-10-27,2026-10-28
+ORD00666,CUST4177,Shirt,Electronics,Credit Card,Same-day,South America,Delivered,2,494.69,0.27,2026-10-28,2026-10-29
+ORD00667,CUST8730,Book,Sports,Credit Card,Same-day,North America,Delivered,5,32.1,0.16,2026-10-29,2026-10-30
+ORD00668,CUST3180,Shirt,Sports,Cash on Delivery,Express,Africa,Cancelled,7,180.73,0.14,2026-10-30,2026-10-31
+ORD00669,CUST5892,Basketball,Home,Cash on Delivery,Express,Europe,Pending,6,243.54,0.01,2026-10-31,2026-11-01
+ORD00670,CUST8043,Shirt,Home,Cash on Delivery,Standard,Africa,Pending,6,254.05,0.26,2026-11-01,2026-11-02
+ORD00671,CUST1137,Sofa,Home,Cash on Delivery,Express,Asia,Delivered,7,161.39,0.0,2026-11-02,2026-11-03
+ORD00672,CUST7327,Laptop,Electronics,Credit Card,Express,Europe,Cancelled,3,365.97,0.28,2026-11-03,2026-11-04
+ORD00673,CUST4472,Laptop,Electronics,PayPal,Express,Asia,Cancelled,3,438.0,0.15,2026-11-04,2026-11-05
+ORD00674,CUST6449,Basketball,Books,Credit Card,Same-day,Europe,Pending,9,469.67,0.1,2026-11-05,2026-11-06
+ORD00675,CUST3832,Sofa,Home,PayPal,Express,Africa,Cancelled,8,403.52,0.28,2026-11-06,2026-11-07
+ORD00676,CUST4579,Book,Sports,Cash on Delivery,Same-day,South America,Pending,5,426.04,0.01,2026-11-07,2026-11-08
+ORD00677,CUST6971,Sofa,Clothing,PayPal,Standard,North America,Pending,6,277.52,0.17,2026-11-08,2026-11-09
+ORD00678,CUST5164,Laptop,Books,Credit Card,Standard,Asia,Pending,1,413.81,0.16,2026-11-09,2026-11-10
+ORD00679,CUST8941,Laptop,Electronics,Credit Card,Same-day,Africa,Cancelled,1,155.23,0.07,2026-11-10,2026-11-11
+ORD00680,CUST6569,Sofa,Books,Cash on Delivery,Same-day,South America,Pending,4,202.25,0.13,2026-11-11,2026-11-12
+ORD00681,CUST5300,Sofa,Books,Credit Card,Same-day,Africa,Pending,2,161.87,0.2,2026-11-12,2026-11-13
+ORD00682,CUST7269,Laptop,Books,Cash on Delivery,Express,Asia,Delivered,7,236.36,0.22,2026-11-13,2026-11-14
+ORD00683,CUST4818,Book,Books,Credit Card,Standard,North America,Pending,2,146.36,0.0,2026-11-14,2026-11-15
+ORD00684,CUST2906,Basketball,Clothing,Credit Card,Same-day,Africa,Pending,2,481.0,0.28,2026-11-15,2026-11-16
+ORD00685,CUST7254,Basketball,Home,Cash on Delivery,Express,Europe,Delivered,5,159.86,0.05,2026-11-16,2026-11-17
+ORD00686,CUST1760,Sofa,Sports,PayPal,Standard,South America,Delivered,4,53.53,0.07,2026-11-17,2026-11-18
+ORD00687,CUST8830,Basketball,Books,Credit Card,Express,Africa,Cancelled,8,265.77,0.08,2026-11-18,2026-11-19
+ORD00688,CUST8350,Laptop,Books,PayPal,Standard,South America,Pending,4,33.26,0.01,2026-11-19,2026-11-20
+ORD00689,CUST7238,Laptop,Books,Credit Card,Express,Europe,Cancelled,6,59.72,0.04,2026-11-20,2026-11-21
+ORD00690,CUST7090,Sofa,Home,Credit Card,Standard,North America,Cancelled,5,113.6,0.3,2026-11-21,2026-11-22
+ORD00691,CUST7031,Sofa,Electronics,Credit Card,Standard,North America,Delivered,2,234.85,0.09,2026-11-22,2026-11-23
+ORD00692,CUST8687,Sofa,Electronics,Credit Card,Express,Europe,Cancelled,8,219.46,0.03,2026-11-23,2026-11-24
+ORD00693,CUST9472,Book,Clothing,PayPal,Same-day,South America,Pending,2,400.85,0.03,2026-11-24,2026-11-25
+ORD00694,CUST2887,Basketball,Electronics,PayPal,Standard,Africa,Delivered,9,371.04,0.22,2026-11-25,2026-11-26
+ORD00695,CUST4266,Sofa,Books,Credit Card,Same-day,Europe,Pending,9,216.03,0.26,2026-11-26,2026-11-27
+ORD00696,CUST1666,Shirt,Books,Credit Card,Express,Asia,Pending,3,170.18,0.08,2026-11-27,2026-11-28
+ORD00697,CUST5188,Shirt,Books,PayPal,Same-day,South America,Delivered,4,161.65,0.01,2026-11-28,2026-11-29
+ORD00698,CUST1671,Laptop,Clothing,Cash on Delivery,Same-day,North America,Pending,8,388.13,0.07,2026-11-29,2026-11-30
+ORD00699,CUST7777,Basketball,Books,Cash on Delivery,Same-day,Europe,Delivered,9,30.78,0.02,2026-11-30,2026-12-01
+ORD00700,CUST8570,Sofa,Electronics,PayPal,Same-day,North America,Pending,3,11.35,0.03,2026-12-01,2026-12-02
+ORD00701,CUST8956,Shirt,Home,Credit Card,Same-day,South America,Delivered,5,398.79,0.13,2026-12-02,2026-12-03
+ORD00702,CUST6124,Basketball,Home,Credit Card,Standard,North America,Cancelled,8,241.19,0.07,2026-12-03,2026-12-04
+ORD00703,CUST6585,Laptop,Sports,Cash on Delivery,Standard,Europe,Pending,3,69.79,0.15,2026-12-04,2026-12-05
+ORD00704,CUST5777,Book,Electronics,Cash on Delivery,Standard,South America,Delivered,7,121.61,0.08,2026-12-05,2026-12-06
+ORD00705,CUST4900,Basketball,Books,PayPal,Express,Asia,Pending,8,466.59,0.28,2026-12-06,2026-12-07
+ORD00706,CUST7677,Basketball,Home,Cash on Delivery,Same-day,Europe,Pending,3,430.45,0.27,2026-12-07,2026-12-08
+ORD00707,CUST7981,Book,Electronics,PayPal,Standard,Africa,Pending,2,356.34,0.17,2026-12-08,2026-12-09
+ORD00708,CUST7376,Basketball,Home,Cash on Delivery,Express,Europe,Delivered,7,243.7,0.11,2026-12-09,2026-12-10
+ORD00709,CUST1523,Laptop,Books,Cash on Delivery,Standard,South America,Cancelled,9,262.56,0.11,2026-12-10,2026-12-11
+ORD00710,CUST3393,Laptop,Home,Cash on Delivery,Standard,Europe,Cancelled,1,487.75,0.12,2026-12-11,2026-12-12
+ORD00711,CUST3593,Book,Sports,Credit Card,Same-day,Asia,Cancelled,3,483.06,0.22,2026-12-12,2026-12-13
+ORD00712,CUST8240,Sofa,Sports,Credit Card,Express,Asia,Delivered,5,111.56,0.14,2026-12-13,2026-12-14
+ORD00713,CUST7937,Shirt,Home,Credit Card,Same-day,Africa,Cancelled,3,406.5,0.26,2026-12-14,2026-12-15
+ORD00714,CUST7190,Sofa,Electronics,Cash on Delivery,Same-day,North America,Delivered,1,102.64,0.28,2026-12-15,2026-12-16
+ORD00715,CUST6240,Basketball,Electronics,PayPal,Standard,South America,Pending,7,110.7,0.1,2026-12-16,2026-12-17
+ORD00716,CUST7493,Shirt,Electronics,PayPal,Same-day,South America,Pending,7,339.67,0.17,2026-12-17,2026-12-18
+ORD00717,CUST3878,Book,Home,PayPal,Express,North America,Cancelled,8,205.48,0.03,2026-12-18,2026-12-19
+ORD00718,CUST5143,Book,Electronics,PayPal,Same-day,Asia,Delivered,5,466.11,0.06,2026-12-19,2026-12-20
+ORD00719,CUST4644,Shirt,Books,Credit Card,Same-day,Asia,Pending,5,49.06,0.12,2026-12-20,2026-12-21
+ORD00720,CUST5432,Laptop,Sports,Credit Card,Same-day,Europe,Delivered,5,258.21,0.06,2026-12-21,2026-12-22
+ORD00721,CUST2276,Shirt,Books,Cash on Delivery,Standard,Africa,Delivered,1,459.67,0.26,2026-12-22,2026-12-23
+ORD00722,CUST6811,Basketball,Electronics,Cash on Delivery,Express,Africa,Pending,5,452.54,0.05,2026-12-23,2026-12-24
+ORD00723,CUST1302,Laptop,Books,PayPal,Standard,Africa,Delivered,6,82.48,0.14,2026-12-24,2026-12-25
+ORD00724,CUST1638,Book,Electronics,Credit Card,Standard,Europe,Pending,1,186.49,0.18,2026-12-25,2026-12-26
+ORD00725,CUST1055,Shirt,Home,PayPal,Standard,Africa,Pending,7,311.47,0.21,2026-12-26,2026-12-27
+ORD00726,CUST9717,Sofa,Books,Cash on Delivery,Standard,North America,Pending,1,83.9,0.11,2026-12-27,2026-12-28
+ORD00727,CUST9150,Sofa,Home,Cash on Delivery,Standard,Europe,Delivered,2,484.17,0.26,2026-12-28,2026-12-29
+ORD00728,CUST3125,Basketball,Home,PayPal,Express,North America,Pending,2,457.8,0.17,2026-12-29,2026-12-30
+ORD00729,CUST1364,Sofa,Clothing,Cash on Delivery,Same-day,Europe,Delivered,5,87.64,0.13,2026-12-30,2026-12-31
+ORD00730,CUST7809,Shirt,Electronics,PayPal,Standard,Africa,Pending,7,64.97,0.02,2026-12-31,2027-01-01
+ORD00731,CUST5621,Shirt,Sports,Credit Card,Standard,North America,Pending,1,47.28,0.14,2027-01-01,2027-01-02
+ORD00732,CUST6126,Sofa,Electronics,PayPal,Express,North America,Cancelled,1,455.17,0.25,2027-01-02,2027-01-03
+ORD00733,CUST6122,Shirt,Sports,Credit Card,Express,North America,Cancelled,1,100.84,0.18,2027-01-03,2027-01-04
+ORD00734,CUST2646,Basketball,Electronics,Credit Card,Same-day,Europe,Cancelled,6,211.06,0.25,2027-01-04,2027-01-05
+ORD00735,CUST1918,Laptop,Home,Cash on Delivery,Express,South America,Delivered,2,227.18,0.15,2027-01-05,2027-01-06
+ORD00736,CUST3797,Basketball,Books,Cash on Delivery,Same-day,Africa,Delivered,1,301.51,0.04,2027-01-06,2027-01-07
+ORD00737,CUST7506,Basketball,Books,Cash on Delivery,Standard,North America,Pending,6,40.51,0.0,2027-01-07,2027-01-08
+ORD00738,CUST6870,Shirt,Clothing,PayPal,Standard,South America,Pending,2,117.25,0.09,2027-01-08,2027-01-09
+ORD00739,CUST2531,Laptop,Sports,PayPal,Same-day,Africa,Pending,6,466.09,0.21,2027-01-09,2027-01-10
+ORD00740,CUST9172,Shirt,Sports,Cash on Delivery,Express,Africa,Pending,8,454.66,0.24,2027-01-10,2027-01-11
+ORD00741,CUST4345,Book,Sports,PayPal,Same-day,North America,Delivered,2,391.74,0.09,2027-01-11,2027-01-12
+ORD00742,CUST8673,Shirt,Home,Cash on Delivery,Express,North America,Pending,9,14.6,0.15,2027-01-12,2027-01-13
+ORD00743,CUST7949,Shirt,Sports,PayPal,Standard,Europe,Pending,8,166.87,0.13,2027-01-13,2027-01-14
+ORD00744,CUST7882,Shirt,Books,Credit Card,Express,South America,Cancelled,1,315.84,0.12,2027-01-14,2027-01-15
+ORD00745,CUST2906,Laptop,Home,Credit Card,Same-day,South America,Pending,7,141.22,0.07,2027-01-15,2027-01-16
+ORD00746,CUST4086,Shirt,Electronics,Cash on Delivery,Same-day,North America,Pending,6,455.25,0.04,2027-01-16,2027-01-17
+ORD00747,CUST9152,Laptop,Sports,PayPal,Standard,Africa,Pending,6,318.78,0.06,2027-01-17,2027-01-18
+ORD00748,CUST6750,Sofa,Sports,PayPal,Express,North America,Delivered,6,40.59,0.02,2027-01-18,2027-01-19
+ORD00749,CUST9905,Book,Electronics,Credit Card,Express,Africa,Cancelled,6,454.96,0.06,2027-01-19,2027-01-20
+ORD00750,CUST2062,Laptop,Sports,Credit Card,Express,Africa,Pending,7,479.09,0.0,2027-01-20,2027-01-21
+ORD00751,CUST2976,Sofa,Electronics,Cash on Delivery,Standard,North America,Pending,3,43.47,0.19,2027-01-21,2027-01-22
+ORD00752,CUST2296,Laptop,Home,Credit Card,Express,Asia,Cancelled,6,268.52,0.09,2027-01-22,2027-01-23
+ORD00753,CUST7229,Laptop,Books,Cash on Delivery,Same-day,South America,Pending,3,155.17,0.29,2027-01-23,2027-01-24
+ORD00754,CUST8641,Book,Electronics,Credit Card,Express,Africa,Delivered,7,199.46,0.06,2027-01-24,2027-01-25
+ORD00755,CUST1125,Basketball,Clothing,Credit Card,Standard,Africa,Pending,7,93.93,0.1,2027-01-25,2027-01-26
+ORD00756,CUST5632,Basketball,Electronics,PayPal,Express,Asia,Delivered,8,291.15,0.11,2027-01-26,2027-01-27
+ORD00757,CUST7288,Laptop,Sports,Credit Card,Express,Europe,Delivered,2,479.2,0.0,2027-01-27,2027-01-28
+ORD00758,CUST4596,Shirt,Home,Credit Card,Same-day,Asia,Pending,9,254.02,0.25,2027-01-28,2027-01-29
+ORD00759,CUST7168,Sofa,Home,Cash on Delivery,Express,Asia,Cancelled,5,46.04,0.01,2027-01-29,2027-01-30
+ORD00760,CUST8561,Shirt,Electronics,Credit Card,Same-day,Africa,Delivered,9,311.9,0.28,2027-01-30,2027-01-31
+ORD00761,CUST9258,Shirt,Books,Cash on Delivery,Same-day,South America,Cancelled,5,173.41,0.27,2027-01-31,2027-02-01
+ORD00762,CUST1232,Laptop,Clothing,Credit Card,Standard,Asia,Pending,7,428.68,0.16,2027-02-01,2027-02-02
+ORD00763,CUST7371,Laptop,Home,Credit Card,Same-day,Europe,Delivered,9,220.17,0.16,2027-02-02,2027-02-03
+ORD00764,CUST5206,Laptop,Sports,Cash on Delivery,Same-day,North America,Pending,4,100.46,0.2,2027-02-03,2027-02-04
+ORD00765,CUST8943,Laptop,Sports,PayPal,Standard,Asia,Cancelled,2,99.6,0.12,2027-02-04,2027-02-05
+ORD00766,CUST7891,Basketball,Books,Cash on Delivery,Same-day,Asia,Pending,9,385.54,0.19,2027-02-05,2027-02-06
+ORD00767,CUST7738,Laptop,Home,Cash on Delivery,Standard,Europe,Pending,2,136.47,0.01,2027-02-06,2027-02-07
+ORD00768,CUST3472,Basketball,Electronics,Cash on Delivery,Express,South America,Delivered,3,384.78,0.02,2027-02-07,2027-02-08
+ORD00769,CUST3739,Basketball,Sports,PayPal,Standard,Asia,Pending,2,106.91,0.14,2027-02-08,2027-02-09
+ORD00770,CUST6401,Laptop,Books,Credit Card,Same-day,Asia,Pending,3,164.23,0.16,2027-02-09,2027-02-10
+ORD00771,CUST2761,Book,Home,Cash on Delivery,Standard,South America,Pending,6,235.42,0.27,2027-02-10,2027-02-11
+ORD00772,CUST1876,Sofa,Home,Cash on Delivery,Same-day,Europe,Delivered,3,471.88,0.03,2027-02-11,2027-02-12
+ORD00773,CUST4812,Shirt,Home,PayPal,Express,Asia,Cancelled,8,466.21,0.25,2027-02-12,2027-02-13
+ORD00774,CUST2460,Basketball,Home,Cash on Delivery,Standard,South America,Cancelled,6,107.4,0.06,2027-02-13,2027-02-14
+ORD00775,CUST2733,Sofa,Home,Credit Card,Express,Asia,Pending,7,182.32,0.12,2027-02-14,2027-02-15
+ORD00776,CUST2605,Book,Sports,PayPal,Same-day,North America,Delivered,1,78.95,0.09,2027-02-15,2027-02-16
+ORD00777,CUST6622,Shirt,Books,Credit Card,Same-day,Africa,Pending,3,257.44,0.12,2027-02-16,2027-02-17
+ORD00778,CUST7767,Shirt,Home,Credit Card,Express,North America,Cancelled,3,232.99,0.05,2027-02-17,2027-02-18
+ORD00779,CUST7986,Basketball,Clothing,PayPal,Standard,Asia,Delivered,2,450.88,0.15,2027-02-18,2027-02-19
+ORD00780,CUST4517,Laptop,Clothing,Cash on Delivery,Standard,Europe,Cancelled,7,465.35,0.24,2027-02-19,2027-02-20
+ORD00781,CUST4735,Book,Books,Credit Card,Same-day,Africa,Cancelled,9,194.87,0.13,2027-02-20,2027-02-21
+ORD00782,CUST9434,Basketball,Electronics,Credit Card,Express,North America,Delivered,4,248.41,0.15,2027-02-21,2027-02-22
+ORD00783,CUST3590,Book,Electronics,Credit Card,Express,South America,Delivered,5,448.64,0.25,2027-02-22,2027-02-23
+ORD00784,CUST2063,Laptop,Electronics,Credit Card,Standard,Europe,Pending,3,404.32,0.21,2027-02-23,2027-02-24
+ORD00785,CUST5324,Laptop,Clothing,PayPal,Standard,North America,Pending,9,6.81,0.15,2027-02-24,2027-02-25
+ORD00786,CUST6342,Basketball,Electronics,PayPal,Standard,South America,Cancelled,4,163.43,0.08,2027-02-25,2027-02-26
+ORD00787,CUST1005,Laptop,Sports,Credit Card,Express,Asia,Delivered,5,213.78,0.27,2027-02-26,2027-02-27
+ORD00788,CUST8489,Sofa,Home,Cash on Delivery,Standard,South America,Delivered,1,118.71,0.17,2027-02-27,2027-02-28
+ORD00789,CUST9659,Shirt,Clothing,Credit Card,Standard,North America,Pending,2,103.79,0.07,2027-02-28,2027-03-01
+ORD00790,CUST9195,Basketball,Books,Cash on Delivery,Same-day,North America,Cancelled,9,23.7,0.08,2027-03-01,2027-03-02
+ORD00791,CUST6966,Book,Books,Credit Card,Standard,Asia,Cancelled,2,323.47,0.24,2027-03-02,2027-03-03
+ORD00792,CUST9837,Sofa,Home,Cash on Delivery,Standard,South America,Pending,5,134.94,0.01,2027-03-03,2027-03-04
+ORD00793,CUST1117,Basketball,Clothing,Credit Card,Express,South America,Delivered,8,30.91,0.3,2027-03-04,2027-03-05
+ORD00794,CUST3551,Laptop,Electronics,Cash on Delivery,Express,Asia,Pending,3,119.33,0.04,2027-03-05,2027-03-06
+ORD00795,CUST6560,Laptop,Electronics,Credit Card,Same-day,South America,Pending,6,401.95,0.24,2027-03-06,2027-03-07
+ORD00796,CUST5289,Laptop,Sports,Credit Card,Standard,Asia,Pending,4,426.49,0.12,2027-03-07,2027-03-08
+ORD00797,CUST1846,Laptop,Sports,Cash on Delivery,Same-day,Europe,Pending,7,244.12,0.15,2027-03-08,2027-03-09
+ORD00798,CUST7316,Book,Electronics,PayPal,Express,North America,Delivered,3,210.95,0.26,2027-03-09,2027-03-10
+ORD00799,CUST7469,Sofa,Books,Cash on Delivery,Same-day,Europe,Pending,6,489.04,0.12,2027-03-10,2027-03-11
+ORD00800,CUST9915,Shirt,Books,PayPal,Express,Africa,Delivered,9,104.28,0.16,2027-03-11,2027-03-12
+ORD00801,CUST1224,Book,Sports,Credit Card,Same-day,Africa,Pending,1,111.6,0.01,2027-03-12,2027-03-13
+ORD00802,CUST5208,Book,Home,Cash on Delivery,Same-day,Africa,Cancelled,3,149.47,0.0,2027-03-13,2027-03-14
+ORD00803,CUST7283,Shirt,Electronics,Cash on Delivery,Standard,Asia,Delivered,2,90.51,0.07,2027-03-14,2027-03-15
+ORD00804,CUST3048,Shirt,Sports,Cash on Delivery,Same-day,South America,Cancelled,8,192.79,0.2,2027-03-15,2027-03-16
+ORD00805,CUST7233,Laptop,Sports,PayPal,Standard,Europe,Pending,7,455.86,0.04,2027-03-16,2027-03-17
+ORD00806,CUST2828,Book,Electronics,PayPal,Standard,Europe,Pending,2,309.6,0.03,2027-03-17,2027-03-18
+ORD00807,CUST2917,Basketball,Electronics,Credit Card,Standard,Europe,Pending,6,208.91,0.12,2027-03-18,2027-03-19
+ORD00808,CUST5234,Shirt,Books,PayPal,Standard,Europe,Delivered,3,467.53,0.19,2027-03-19,2027-03-20
+ORD00809,CUST7988,Shirt,Home,PayPal,Same-day,Africa,Cancelled,8,28.99,0.21,2027-03-20,2027-03-21
+ORD00810,CUST3026,Sofa,Home,Credit Card,Express,Europe,Delivered,3,109.09,0.05,2027-03-21,2027-03-22
+ORD00811,CUST4744,Basketball,Electronics,Cash on Delivery,Express,South America,Delivered,9,285.11,0.02,2027-03-22,2027-03-23
+ORD00812,CUST1009,Basketball,Clothing,Cash on Delivery,Express,Africa,Pending,1,309.7,0.28,2027-03-23,2027-03-24
+ORD00813,CUST1260,Shirt,Sports,Credit Card,Same-day,Europe,Cancelled,5,24.58,0.08,2027-03-24,2027-03-25
+ORD00814,CUST7038,Laptop,Sports,Cash on Delivery,Standard,Asia,Pending,3,204.5,0.26,2027-03-25,2027-03-26
+ORD00815,CUST3219,Sofa,Electronics,PayPal,Express,North America,Delivered,6,326.33,0.26,2027-03-26,2027-03-27
+ORD00816,CUST8041,Basketball,Clothing,Credit Card,Same-day,North America,Pending,2,350.54,0.23,2027-03-27,2027-03-28
+ORD00817,CUST3060,Shirt,Books,Credit Card,Standard,North America,Cancelled,9,320.88,0.05,2027-03-28,2027-03-29
+ORD00818,CUST6287,Basketball,Electronics,Credit Card,Express,Africa,Pending,6,163.68,0.25,2027-03-29,2027-03-30
+ORD00819,CUST2619,Sofa,Electronics,Cash on Delivery,Standard,Europe,Cancelled,7,51.29,0.23,2027-03-30,2027-03-31
+ORD00820,CUST9512,Sofa,Sports,Credit Card,Express,Africa,Cancelled,5,216.42,0.18,2027-03-31,2027-04-01
+ORD00821,CUST2342,Book,Electronics,Credit Card,Express,South America,Pending,9,68.73,0.1,2027-04-01,2027-04-02
+ORD00822,CUST3832,Shirt,Electronics,Credit Card,Express,Asia,Delivered,1,474.07,0.08,2027-04-02,2027-04-03
+ORD00823,CUST3824,Sofa,Electronics,Cash on Delivery,Standard,Asia,Pending,5,240.21,0.04,2027-04-03,2027-04-04
+ORD00824,CUST2994,Book,Sports,PayPal,Same-day,North America,Delivered,6,162.04,0.15,2027-04-04,2027-04-05
+ORD00825,CUST4490,Book,Books,Credit Card,Standard,North America,Delivered,7,384.32,0.18,2027-04-05,2027-04-06
+ORD00826,CUST8984,Basketball,Books,PayPal,Express,North America,Pending,4,251.48,0.11,2027-04-06,2027-04-07
+ORD00827,CUST2604,Basketball,Electronics,Cash on Delivery,Standard,Europe,Delivered,1,158.47,0.14,2027-04-07,2027-04-08
+ORD00828,CUST1235,Book,Sports,Cash on Delivery,Same-day,South America,Delivered,8,406.92,0.11,2027-04-08,2027-04-09
+ORD00829,CUST2908,Basketball,Books,Cash on Delivery,Standard,South America,Pending,4,434.24,0.19,2027-04-09,2027-04-10
+ORD00830,CUST9567,Sofa,Books,Cash on Delivery,Same-day,South America,Pending,3,338.14,0.27,2027-04-10,2027-04-11
+ORD00831,CUST4530,Laptop,Books,PayPal,Same-day,South America,Pending,7,28.25,0.05,2027-04-11,2027-04-12
+ORD00832,CUST6256,Sofa,Sports,Credit Card,Standard,North America,Delivered,2,285.33,0.11,2027-04-12,2027-04-13
+ORD00833,CUST3635,Book,Sports,Cash on Delivery,Express,Asia,Cancelled,8,382.83,0.04,2027-04-13,2027-04-14
+ORD00834,CUST9162,Book,Electronics,Cash on Delivery,Same-day,North America,Delivered,6,72.57,0.19,2027-04-14,2027-04-15
+ORD00835,CUST3560,Sofa,Home,PayPal,Standard,South America,Cancelled,7,118.19,0.22,2027-04-15,2027-04-16
+ORD00836,CUST6415,Basketball,Books,PayPal,Same-day,North America,Pending,5,441.84,0.28,2027-04-16,2027-04-17
+ORD00837,CUST4391,Basketball,Home,Cash on Delivery,Express,South America,Cancelled,9,14.96,0.08,2027-04-17,2027-04-18
+ORD00838,CUST6951,Book,Sports,Credit Card,Standard,Africa,Pending,5,377.6,0.29,2027-04-18,2027-04-19
+ORD00839,CUST6468,Shirt,Sports,Credit Card,Standard,Asia,Pending,5,239.52,0.02,2027-04-19,2027-04-20
+ORD00840,CUST9007,Basketball,Sports,Cash on Delivery,Standard,Africa,Cancelled,3,226.15,0.18,2027-04-20,2027-04-21
+ORD00841,CUST7413,Sofa,Home,PayPal,Express,Europe,Pending,1,8.51,0.02,2027-04-21,2027-04-22
+ORD00842,CUST7941,Basketball,Sports,Cash on Delivery,Same-day,North America,Cancelled,2,410.6,0.27,2027-04-22,2027-04-23
+ORD00843,CUST5820,Sofa,Electronics,Cash on Delivery,Standard,Europe,Pending,8,183.11,0.16,2027-04-23,2027-04-24
+ORD00844,CUST3898,Book,Sports,PayPal,Same-day,North America,Delivered,1,272.68,0.2,2027-04-24,2027-04-25
+ORD00845,CUST8546,Basketball,Clothing,Cash on Delivery,Same-day,Africa,Delivered,7,340.26,0.25,2027-04-25,2027-04-26
+ORD00846,CUST1077,Sofa,Home,Cash on Delivery,Express,South America,Pending,5,352.8,0.05,2027-04-26,2027-04-27
+ORD00847,CUST8577,Book,Clothing,Cash on Delivery,Standard,South America,Pending,3,478.21,0.01,2027-04-27,2027-04-28
+ORD00848,CUST5227,Shirt,Sports,PayPal,Same-day,North America,Cancelled,7,268.01,0.26,2027-04-28,2027-04-29
+ORD00849,CUST1600,Sofa,Electronics,Credit Card,Standard,South America,Delivered,9,202.86,0.09,2027-04-29,2027-04-30
+ORD00850,CUST2065,Shirt,Books,Credit Card,Standard,Africa,Cancelled,2,477.08,0.04,2027-04-30,2027-05-01
+ORD00851,CUST3136,Shirt,Sports,PayPal,Express,South America,Pending,8,322.84,0.14,2027-05-01,2027-05-02
+ORD00852,CUST7943,Laptop,Electronics,Credit Card,Standard,Africa,Pending,9,152.58,0.18,2027-05-02,2027-05-03
+ORD00853,CUST8804,Basketball,Home,Cash on Delivery,Standard,Europe,Cancelled,3,67.6,0.01,2027-05-03,2027-05-04
+ORD00854,CUST7565,Sofa,Clothing,Credit Card,Same-day,Africa,Pending,2,422.06,0.08,2027-05-04,2027-05-05
+ORD00855,CUST6984,Shirt,Clothing,Cash on Delivery,Express,Asia,Delivered,7,184.28,0.01,2027-05-05,2027-05-06
+ORD00856,CUST6142,Laptop,Clothing,Credit Card,Standard,Asia,Cancelled,5,331.93,0.13,2027-05-06,2027-05-07
+ORD00857,CUST5670,Book,Home,PayPal,Same-day,Asia,Delivered,5,238.05,0.27,2027-05-07,2027-05-08
+ORD00858,CUST3190,Sofa,Electronics,Credit Card,Express,North America,Delivered,5,103.47,0.29,2027-05-08,2027-05-09
+ORD00859,CUST3712,Shirt,Home,Credit Card,Express,North America,Delivered,4,302.83,0.19,2027-05-09,2027-05-10
+ORD00860,CUST3192,Basketball,Clothing,Credit Card,Same-day,North America,Cancelled,5,35.04,0.05,2027-05-10,2027-05-11
+ORD00861,CUST2248,Laptop,Sports,PayPal,Same-day,Africa,Pending,4,209.6,0.27,2027-05-11,2027-05-12
+ORD00862,CUST5033,Shirt,Books,Credit Card,Same-day,North America,Delivered,6,275.57,0.15,2027-05-12,2027-05-13
+ORD00863,CUST2997,Basketball,Home,PayPal,Same-day,Europe,Delivered,4,220.84,0.05,2027-05-13,2027-05-14
+ORD00864,CUST4687,Shirt,Home,Cash on Delivery,Same-day,Asia,Delivered,2,375.59,0.28,2027-05-14,2027-05-15
+ORD00865,CUST5018,Sofa,Electronics,Credit Card,Standard,Africa,Pending,9,414.82,0.23,2027-05-15,2027-05-16
+ORD00866,CUST2970,Sofa,Electronics,PayPal,Standard,Asia,Pending,2,386.77,0.22,2027-05-16,2027-05-17
+ORD00867,CUST9389,Sofa,Home,PayPal,Express,North America,Cancelled,9,24.21,0.21,2027-05-17,2027-05-18
+ORD00868,CUST6765,Laptop,Clothing,Credit Card,Standard,Africa,Pending,6,101.09,0.06,2027-05-18,2027-05-19
+ORD00869,CUST2202,Sofa,Books,Cash on Delivery,Standard,South America,Cancelled,9,270.62,0.06,2027-05-19,2027-05-20
+ORD00870,CUST9135,Basketball,Electronics,PayPal,Standard,Europe,Cancelled,9,467.74,0.21,2027-05-20,2027-05-21
+ORD00871,CUST6567,Shirt,Clothing,Credit Card,Same-day,North America,Cancelled,3,418.3,0.07,2027-05-21,2027-05-22
+ORD00872,CUST8667,Book,Sports,Cash on Delivery,Express,North America,Cancelled,1,422.05,0.13,2027-05-22,2027-05-23
+ORD00873,CUST6742,Basketball,Electronics,PayPal,Express,Europe,Cancelled,1,155.09,0.23,2027-05-23,2027-05-24
+ORD00874,CUST6788,Basketball,Clothing,PayPal,Express,Europe,Delivered,3,217.58,0.24,2027-05-24,2027-05-25
+ORD00875,CUST6408,Sofa,Clothing,Cash on Delivery,Express,South America,Pending,5,238.0,0.14,2027-05-25,2027-05-26
+ORD00876,CUST9669,Laptop,Books,Cash on Delivery,Standard,North America,Delivered,3,82.9,0.24,2027-05-26,2027-05-27
+ORD00877,CUST1922,Shirt,Books,Credit Card,Standard,North America,Cancelled,9,20.38,0.25,2027-05-27,2027-05-28
+ORD00878,CUST1419,Laptop,Sports,Credit Card,Same-day,Asia,Pending,9,473.72,0.2,2027-05-28,2027-05-29
+ORD00879,CUST3204,Shirt,Clothing,PayPal,Express,Africa,Delivered,3,124.15,0.07,2027-05-29,2027-05-30
+ORD00880,CUST2120,Shirt,Clothing,Cash on Delivery,Standard,Africa,Delivered,3,123.77,0.08,2027-05-30,2027-05-31
+ORD00881,CUST1950,Laptop,Books,Cash on Delivery,Standard,Asia,Cancelled,5,46.27,0.09,2027-05-31,2027-06-01
+ORD00882,CUST3336,Basketball,Electronics,Cash on Delivery,Same-day,Africa,Delivered,2,464.61,0.04,2027-06-01,2027-06-02
+ORD00883,CUST6373,Shirt,Electronics,PayPal,Same-day,Europe,Delivered,6,291.97,0.08,2027-06-02,2027-06-03
+ORD00884,CUST3243,Laptop,Home,Cash on Delivery,Same-day,Africa,Delivered,7,335.18,0.06,2027-06-03,2027-06-04
+ORD00885,CUST3645,Shirt,Books,Cash on Delivery,Standard,Africa,Delivered,9,456.23,0.14,2027-06-04,2027-06-05
+ORD00886,CUST5612,Book,Home,PayPal,Standard,Asia,Delivered,6,176.08,0.27,2027-06-05,2027-06-06
+ORD00887,CUST2865,Basketball,Books,Credit Card,Same-day,South America,Cancelled,3,312.65,0.03,2027-06-06,2027-06-07
+ORD00888,CUST7028,Sofa,Sports,Credit Card,Express,Africa,Cancelled,5,24.21,0.22,2027-06-07,2027-06-08
+ORD00889,CUST8326,Shirt,Clothing,PayPal,Same-day,Africa,Delivered,4,97.45,0.21,2027-06-08,2027-06-09
+ORD00890,CUST7371,Book,Sports,Cash on Delivery,Same-day,South America,Cancelled,5,416.47,0.03,2027-06-09,2027-06-10
+ORD00891,CUST7359,Sofa,Books,PayPal,Same-day,Asia,Cancelled,8,384.55,0.28,2027-06-10,2027-06-11
+ORD00892,CUST8863,Sofa,Clothing,Credit Card,Same-day,South America,Pending,8,178.57,0.17,2027-06-11,2027-06-12
+ORD00893,CUST4228,Shirt,Electronics,Credit Card,Standard,Asia,Delivered,6,191.52,0.11,2027-06-12,2027-06-13
+ORD00894,CUST4719,Laptop,Electronics,PayPal,Express,Europe,Cancelled,1,269.11,0.23,2027-06-13,2027-06-14
+ORD00895,CUST3371,Shirt,Home,PayPal,Same-day,Asia,Cancelled,8,5.12,0.08,2027-06-14,2027-06-15
+ORD00896,CUST3891,Book,Books,Credit Card,Express,Europe,Delivered,8,124.42,0.21,2027-06-15,2027-06-16
+ORD00897,CUST4756,Sofa,Books,PayPal,Express,Europe,Pending,2,108.07,0.01,2027-06-16,2027-06-17
+ORD00898,CUST5225,Shirt,Electronics,Credit Card,Express,Asia,Delivered,4,128.99,0.25,2027-06-17,2027-06-18
+ORD00899,CUST1094,Laptop,Sports,PayPal,Same-day,North America,Pending,2,403.92,0.13,2027-06-18,2027-06-19
+ORD00900,CUST3674,Shirt,Clothing,PayPal,Standard,Asia,Delivered,4,143.44,0.19,2027-06-19,2027-06-20
+ORD00901,CUST7898,Basketball,Sports,PayPal,Same-day,Africa,Delivered,7,99.8,0.07,2027-06-20,2027-06-21
+ORD00902,CUST1793,Laptop,Sports,Credit Card,Express,Africa,Delivered,9,254.61,0.2,2027-06-21,2027-06-22
+ORD00903,CUST3116,Book,Electronics,PayPal,Express,North America,Delivered,8,433.49,0.23,2027-06-22,2027-06-23
+ORD00904,CUST6779,Sofa,Electronics,Credit Card,Standard,Europe,Pending,9,124.47,0.14,2027-06-23,2027-06-24
+ORD00905,CUST7166,Shirt,Electronics,Credit Card,Same-day,North America,Pending,8,43.88,0.19,2027-06-24,2027-06-25
+ORD00906,CUST1814,Laptop,Home,PayPal,Express,Africa,Cancelled,2,181.42,0.14,2027-06-25,2027-06-26
+ORD00907,CUST1345,Basketball,Sports,PayPal,Standard,North America,Delivered,7,375.09,0.27,2027-06-26,2027-06-27
+ORD00908,CUST9554,Laptop,Books,Credit Card,Express,Asia,Pending,2,277.59,0.15,2027-06-27,2027-06-28
+ORD00909,CUST3443,Basketball,Clothing,Credit Card,Standard,North America,Pending,2,409.31,0.25,2027-06-28,2027-06-29
+ORD00910,CUST8783,Book,Home,Cash on Delivery,Standard,Europe,Pending,4,480.0,0.24,2027-06-29,2027-06-30
+ORD00911,CUST1984,Sofa,Books,Credit Card,Same-day,Asia,Delivered,1,397.37,0.12,2027-06-30,2027-07-01
+ORD00912,CUST8790,Book,Sports,Cash on Delivery,Express,South America,Cancelled,5,303.88,0.07,2027-07-01,2027-07-02
+ORD00913,CUST1827,Shirt,Electronics,Cash on Delivery,Same-day,Africa,Pending,6,249.2,0.12,2027-07-02,2027-07-03
+ORD00914,CUST4531,Laptop,Sports,Cash on Delivery,Express,Africa,Delivered,9,24.83,0.25,2027-07-03,2027-07-04
+ORD00915,CUST8147,Basketball,Clothing,PayPal,Same-day,North America,Pending,8,492.24,0.07,2027-07-04,2027-07-05
+ORD00916,CUST5451,Basketball,Home,PayPal,Express,Asia,Pending,2,194.82,0.16,2027-07-05,2027-07-06
+ORD00917,CUST4876,Laptop,Home,Credit Card,Same-day,South America,Cancelled,1,80.35,0.24,2027-07-06,2027-07-07
+ORD00918,CUST6959,Laptop,Clothing,Cash on Delivery,Standard,Asia,Pending,2,335.02,0.11,2027-07-07,2027-07-08
+ORD00919,CUST1126,Shirt,Books,PayPal,Express,Africa,Pending,7,145.72,0.19,2027-07-08,2027-07-09
+ORD00920,CUST4177,Book,Books,PayPal,Express,Asia,Delivered,4,294.96,0.07,2027-07-09,2027-07-10
+ORD00921,CUST9795,Basketball,Home,PayPal,Standard,South America,Delivered,5,295.45,0.03,2027-07-10,2027-07-11
+ORD00922,CUST7024,Shirt,Home,PayPal,Same-day,North America,Cancelled,7,225.64,0.24,2027-07-11,2027-07-12
+ORD00923,CUST6109,Book,Electronics,PayPal,Express,Europe,Delivered,3,418.88,0.03,2027-07-12,2027-07-13
+ORD00924,CUST5146,Shirt,Books,Cash on Delivery,Express,Asia,Delivered,2,136.16,0.08,2027-07-13,2027-07-14
+ORD00925,CUST8196,Basketball,Clothing,Cash on Delivery,Same-day,Europe,Cancelled,7,227.07,0.26,2027-07-14,2027-07-15
+ORD00926,CUST4368,Laptop,Books,Cash on Delivery,Standard,Africa,Pending,5,271.16,0.1,2027-07-15,2027-07-16
+ORD00927,CUST4797,Laptop,Electronics,Cash on Delivery,Same-day,North America,Cancelled,1,333.49,0.29,2027-07-16,2027-07-17
+ORD00928,CUST2792,Book,Home,Credit Card,Same-day,North America,Delivered,1,393.07,0.29,2027-07-17,2027-07-18
+ORD00929,CUST6732,Sofa,Home,Cash on Delivery,Same-day,Asia,Cancelled,9,200.43,0.08,2027-07-18,2027-07-19
+ORD00930,CUST4476,Book,Electronics,PayPal,Express,North America,Pending,5,324.79,0.01,2027-07-19,2027-07-20
+ORD00931,CUST4417,Sofa,Clothing,Cash on Delivery,Standard,Asia,Cancelled,1,79.55,0.21,2027-07-20,2027-07-21
+ORD00932,CUST2645,Shirt,Home,Credit Card,Standard,Asia,Delivered,7,466.66,0.14,2027-07-21,2027-07-22
+ORD00933,CUST4030,Shirt,Sports,PayPal,Same-day,Europe,Delivered,9,194.61,0.03,2027-07-22,2027-07-23
+ORD00934,CUST3872,Basketball,Home,Cash on Delivery,Express,North America,Cancelled,1,366.11,0.21,2027-07-23,2027-07-24
+ORD00935,CUST4072,Sofa,Sports,Cash on Delivery,Same-day,Asia,Pending,4,15.07,0.01,2027-07-24,2027-07-25
+ORD00936,CUST2854,Basketball,Electronics,Cash on Delivery,Express,Europe,Cancelled,3,106.57,0.26,2027-07-25,2027-07-26
+ORD00937,CUST5021,Laptop,Electronics,PayPal,Express,South America,Pending,5,246.11,0.04,2027-07-26,2027-07-27
+ORD00938,CUST5662,Sofa,Home,PayPal,Express,Europe,Pending,7,439.73,0.04,2027-07-27,2027-07-28
+ORD00939,CUST7514,Book,Books,Credit Card,Express,Europe,Cancelled,8,265.99,0.05,2027-07-28,2027-07-29
+ORD00940,CUST6031,Laptop,Sports,PayPal,Standard,Asia,Pending,2,465.29,0.29,2027-07-29,2027-07-30
+ORD00941,CUST3708,Laptop,Clothing,PayPal,Express,Africa,Delivered,7,244.48,0.21,2027-07-30,2027-07-31
+ORD00942,CUST8112,Book,Home,Cash on Delivery,Express,Africa,Cancelled,1,247.77,0.24,2027-07-31,2027-08-01
+ORD00943,CUST9393,Laptop,Clothing,PayPal,Same-day,Africa,Pending,7,64.27,0.12,2027-08-01,2027-08-02
+ORD00944,CUST4507,Sofa,Home,Cash on Delivery,Same-day,Europe,Delivered,8,402.31,0.1,2027-08-02,2027-08-03
+ORD00945,CUST7456,Basketball,Books,Cash on Delivery,Standard,Asia,Cancelled,2,127.25,0.07,2027-08-03,2027-08-04
+ORD00946,CUST5212,Laptop,Books,PayPal,Same-day,North America,Delivered,9,450.31,0.14,2027-08-04,2027-08-05
+ORD00947,CUST8970,Sofa,Books,Credit Card,Express,Europe,Delivered,1,455.86,0.17,2027-08-05,2027-08-06
+ORD00948,CUST9766,Shirt,Books,Credit Card,Same-day,Europe,Delivered,6,471.94,0.19,2027-08-06,2027-08-07
+ORD00949,CUST1536,Sofa,Electronics,PayPal,Standard,Asia,Pending,1,262.51,0.08,2027-08-07,2027-08-08
+ORD00950,CUST2625,Basketball,Electronics,Credit Card,Same-day,South America,Cancelled,3,340.16,0.28,2027-08-08,2027-08-09
+ORD00951,CUST8973,Sofa,Sports,Cash on Delivery,Same-day,Europe,Cancelled,6,390.37,0.05,2027-08-09,2027-08-10
+ORD00952,CUST9577,Book,Clothing,Cash on Delivery,Standard,South America,Pending,3,69.85,0.29,2027-08-10,2027-08-11
+ORD00953,CUST9070,Basketball,Home,PayPal,Standard,South America,Cancelled,8,302.47,0.0,2027-08-11,2027-08-12
+ORD00954,CUST9666,Shirt,Home,Credit Card,Express,Africa,Delivered,5,21.98,0.14,2027-08-12,2027-08-13
+ORD00955,CUST9609,Book,Electronics,Credit Card,Same-day,Asia,Cancelled,2,251.3,0.1,2027-08-13,2027-08-14
+ORD00956,CUST7490,Sofa,Home,Cash on Delivery,Express,South America,Pending,4,81.65,0.13,2027-08-14,2027-08-15
+ORD00957,CUST4600,Basketball,Electronics,PayPal,Same-day,Asia,Delivered,9,95.55,0.17,2027-08-15,2027-08-16
+ORD00958,CUST7783,Shirt,Sports,Credit Card,Same-day,Africa,Pending,4,185.7,0.13,2027-08-16,2027-08-17
+ORD00959,CUST5971,Book,Clothing,PayPal,Express,Asia,Delivered,8,219.06,0.12,2027-08-17,2027-08-18
+ORD00960,CUST2205,Shirt,Sports,Credit Card,Same-day,Europe,Delivered,5,313.47,0.22,2027-08-18,2027-08-19
+ORD00961,CUST2990,Sofa,Books,Cash on Delivery,Same-day,South America,Cancelled,1,41.84,0.21,2027-08-19,2027-08-20
+ORD00962,CUST6299,Shirt,Books,Cash on Delivery,Same-day,Asia,Delivered,7,254.33,0.25,2027-08-20,2027-08-21
+ORD00963,CUST4572,Laptop,Books,PayPal,Standard,North America,Pending,3,95.4,0.07,2027-08-21,2027-08-22
+ORD00964,CUST6975,Book,Sports,Cash on Delivery,Express,Asia,Cancelled,8,289.12,0.18,2027-08-22,2027-08-23
+ORD00965,CUST7320,Shirt,Home,Credit Card,Standard,South America,Pending,3,320.52,0.18,2027-08-23,2027-08-24
+ORD00966,CUST5380,Sofa,Clothing,Cash on Delivery,Express,Africa,Delivered,1,280.57,0.11,2027-08-24,2027-08-25
+ORD00967,CUST5757,Sofa,Books,PayPal,Express,Africa,Pending,5,370.46,0.15,2027-08-25,2027-08-26
+ORD00968,CUST3713,Shirt,Books,PayPal,Same-day,South America,Pending,2,171.13,0.09,2027-08-26,2027-08-27
+ORD00969,CUST6588,Sofa,Books,PayPal,Express,Europe,Delivered,4,383.73,0.04,2027-08-27,2027-08-28
+ORD00970,CUST1966,Basketball,Clothing,Credit Card,Standard,Europe,Cancelled,1,219.22,0.06,2027-08-28,2027-08-29
+ORD00971,CUST5944,Basketball,Books,Credit Card,Standard,Africa,Pending,9,244.67,0.03,2027-08-29,2027-08-30
+ORD00972,CUST4432,Basketball,Clothing,Credit Card,Standard,Africa,Delivered,6,325.81,0.2,2027-08-30,2027-08-31
+ORD00973,CUST1688,Laptop,Books,Credit Card,Express,South America,Cancelled,8,14.09,0.2,2027-08-31,2027-09-01
+ORD00974,CUST5243,Shirt,Sports,Credit Card,Standard,Europe,Cancelled,4,328.73,0.29,2027-09-01,2027-09-02
+ORD00975,CUST4701,Laptop,Sports,Cash on Delivery,Express,Africa,Cancelled,9,311.2,0.22,2027-09-02,2027-09-03
+ORD00976,CUST9533,Sofa,Clothing,Credit Card,Standard,Europe,Pending,2,158.37,0.02,2027-09-03,2027-09-04
+ORD00977,CUST6182,Laptop,Sports,Credit Card,Standard,Africa,Pending,9,47.47,0.27,2027-09-04,2027-09-05
+ORD00978,CUST7704,Sofa,Clothing,Cash on Delivery,Express,Asia,Pending,5,50.01,0.26,2027-09-05,2027-09-06
+ORD00979,CUST5422,Sofa,Sports,Credit Card,Standard,North America,Cancelled,6,462.0,0.13,2027-09-06,2027-09-07
+ORD00980,CUST2759,Book,Sports,PayPal,Same-day,Asia,Pending,3,346.19,0.18,2027-09-07,2027-09-08
+ORD00981,CUST3482,Basketball,Clothing,Credit Card,Express,Africa,Delivered,4,67.92,0.29,2027-09-08,2027-09-09
+ORD00982,CUST9058,Sofa,Home,Credit Card,Express,North America,Pending,6,181.58,0.16,2027-09-09,2027-09-10
+ORD00983,CUST1951,Book,Sports,PayPal,Express,North America,Pending,7,298.28,0.27,2027-09-10,2027-09-11
+ORD00984,CUST9914,Basketball,Books,PayPal,Same-day,Africa,Cancelled,1,418.61,0.02,2027-09-11,2027-09-12
+ORD00985,CUST3079,Sofa,Home,PayPal,Express,Africa,Pending,7,26.61,0.06,2027-09-12,2027-09-13
+ORD00986,CUST3717,Sofa,Clothing,PayPal,Standard,Europe,Delivered,1,122.13,0.13,2027-09-13,2027-09-14
+ORD00987,CUST5524,Laptop,Home,Credit Card,Standard,Africa,Cancelled,5,445.43,0.18,2027-09-14,2027-09-15
+ORD00988,CUST9477,Laptop,Electronics,PayPal,Standard,South America,Delivered,6,9.54,0.24,2027-09-15,2027-09-16
+ORD00989,CUST8311,Basketball,Electronics,PayPal,Express,Africa,Cancelled,2,104.69,0.3,2027-09-16,2027-09-17
+ORD00990,CUST8186,Sofa,Sports,Cash on Delivery,Standard,South America,Cancelled,9,479.72,0.12,2027-09-17,2027-09-18
+ORD00991,CUST3065,Shirt,Sports,PayPal,Express,Africa,Pending,6,308.63,0.01,2027-09-18,2027-09-19
+ORD00992,CUST1768,Laptop,Books,PayPal,Standard,Europe,Delivered,7,134.53,0.24,2027-09-19,2027-09-20
+ORD00993,CUST6490,Basketball,Home,Cash on Delivery,Same-day,South America,Cancelled,8,38.16,0.18,2027-09-20,2027-09-21
+ORD00994,CUST7645,Sofa,Electronics,Cash on Delivery,Same-day,Asia,Pending,1,18.95,0.06,2027-09-21,2027-09-22
+ORD00995,CUST6083,Sofa,Sports,Credit Card,Same-day,South America,Cancelled,8,126.15,0.15,2027-09-22,2027-09-23
+ORD00996,CUST6232,Shirt,Home,Cash on Delivery,Same-day,Europe,Cancelled,4,441.34,0.22,2027-09-23,2027-09-24
+ORD00997,CUST6797,Basketball,Sports,Credit Card,Express,South America,Cancelled,8,210.88,0.23,2027-09-24,2027-09-25
+ORD00998,CUST5926,Sofa,Sports,Cash on Delivery,Standard,Africa,Cancelled,6,361.57,0.15,2027-09-25,2027-09-26
+ORD00999,CUST7016,Laptop,Electronics,Cash on Delivery,Same-day,Africa,Cancelled,9,459.55,0.09,2027-09-26,2027-09-27
+ORD01000,CUST4335,Shirt,Electronics,Credit Card,Express,Europe,Cancelled,4,206.98,0.29,2027-09-27,2027-09-28
